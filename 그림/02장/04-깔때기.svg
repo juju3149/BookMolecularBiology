@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">접힘 깔때기</title><desc id="d">위에는 풀린 모양이 많고 에너지가 높다. 아래로 갈수록 모양이 줄고 바닥에 제 모양이 있다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">접힘 깔때기</text>
+<path d="M190 110 C250 150 270 190 300 210 C325 226 318 250 345 268 C378 290 380 330 420 384 C436 398 464 398 480 384 C520 330 522 290 555 268 C582 250 575 226 600 210 C630 190 650 150 710 110" fill="#f3f0fb" stroke="#6b55b0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="450" cy="110" rx="260" ry="24" fill="#e3dcf6" stroke="#6b55b0" stroke-width="3"/>
+<path d="M301.0 115.0 C312.5 93.0 322.5 129.0 334.0 110 C344.0 93.0 354.0 128.0 364.0 108.0 C369.0 99.0 375.0 105.0 380.0 114.0" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M411.0 117.0 C422.5 95.0 432.5 131.0 444.0 112 C454.0 95.0 464.0 130.0 474.0 110.0 C479.0 101.0 485.0 107.0 490.0 116.0" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M521.0 115.0 C532.5 93.0 542.5 129.0 554.0 110 C564.0 93.0 574.0 128.0 584.0 108.0 C589.0 99.0 595.0 105.0 600.0 114.0" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M417.0 211.0 C411.5 172.5 439.0 172.5 436.8 200 C434.6 224.75 461.0 224.75 457.7 196.7 C454.4 169.75 483.0 175.25 477.5 201.1 C473.1 218.7 486.3 220.9 489.6 207.7" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424.8 290.4 C420.6 261.0 441.6 261.0 439.92 282 C438.24 300.9 458.4 300.9 455.88 279.48 C453.36 258.9 475.2 263.1 471.0 282.84 C467.64 296.28 477.72 297.96 480.24 287.88" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M425.64 355.36 C420.6 332.68 444.12 325.12 455.88 332.68 C471.84 326.8 481.08 346.12 471.84 357.88 C474.36 374.68 451.68 376.36 444.12 369.64 C431.52 374.68 423.12 367.12 425.64 355.36 Z" fill="#e3f3f0" stroke="#2f8f83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110.0" y1="130.0" x2="110.0" y2="367.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="110.0,380.0 102.2,367.0 117.8,367.0" fill="#22313f"/>
+<text x="110.0" y="112.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">덜 편안함</text>
+<text x="110.0" y="408.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">편안함</text>
+<text x="795.0" y="104.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">풀린 모양:</text>
+<text x="795.0" y="128.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">아주 많다</text>
+<text x="742.0" y="206.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">가까운 토막부터</text>
+<text x="742.0" y="230.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">나선과 병풍이 된다</text>
+<text x="690.0" y="300.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">토막들이 모인다</text>
+<text x="640.0" y="376.0" font-size="16.5" fill="#2f8f83" text-anchor="middle" font-weight="700">제 모양: 하나쯤</text>
+<line x1="556.0" y1="371.0" x2="496.0" y2="365.0" stroke="#2f8f83" stroke-width="3" stroke-linecap="round"/>
+<polygon points="486.0,364.0 496.5,359.0 495.4,371.0" fill="#2f8f83"/>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">다 해 보지 않는다. 조금 편해지는 쪽으로 흘러내린다 (개념도)</text>
+</svg>

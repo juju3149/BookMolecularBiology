@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">안핀슨의 실험: 순서만으로 돌아온다</title><desc id="d">풀린 단백질에서 약을 치우면 제 모양으로 돌아오고, 풀린 채 황의 손을 잡게 하면 1%만 일한다. 조금 풀어 주면 옳은 모양으로 돌아온다</desc>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">안핀슨의 실험: 순서만으로 돌아온다</text>
+<rect x="40.0" y="180.0" width="210.0" height="160.0" rx="14" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<text x="145.0" y="302.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">제 모양의 효소</text>
+<text x="145.0" y="326.0" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">일한다</text>
+<path d="M103.24000000000001 243.76 C94.6 204.88 134.92 191.92000000000002 155.08 204.88 C182.44 194.8 198.28 227.92 182.44 248.08 C186.76 276.88 147.88 279.76 134.92 268.24 C113.32 276.88 98.92 263.92 103.24000000000001 243.76 Z" fill="#e3f3f0" stroke="#2f8f83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115.0 249.0 C110.5 217.5 133.0 217.5 131.2 240 C129.4 260.25 151.0 260.25 148.3 237.3 C145.6 215.25 169.0 219.75 164.5 240.9 C160.9 255.3 171.7 257.1 174.4 246.3" fill="none" stroke="#2f8f83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="345.0" y="180.0" width="210.0" height="160.0" rx="14" fill="#ffffff" stroke="#d9731a" stroke-width="3"/>
+<text x="450.0" y="302.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">다 풀린 실</text>
+<text x="450.0" y="326.0" font-size="16" fill="#d9731a" text-anchor="middle" font-weight="700">일하지 못한다</text>
+<path d="M368.1 248.5 C392.25 202.3 413.25 277.9 437.4 238 C458.4 202.3 479.4 275.8 500.4 233.8 C510.9 214.9 523.5 227.5 534.0 246.4" fill="none" stroke="#d9731a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="650.0" y="76.0" width="210.0" height="160.0" rx="14" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<text x="755.0" y="198.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">먼저 접히고 손을 잡음</text>
+<text x="755.0" y="222.0" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">다시 일한다</text>
+<path d="M716.72 135.28 C708.8 99.64 745.76 87.75999999999999 764.24 99.64 C789.32 90.4 803.84 120.76 789.32 139.24 C793.28 165.64 757.64 168.28 745.76 157.72 C725.96 165.64 712.76 153.76 716.72 135.28 Z" fill="#e3f3f0" stroke="#2f8f83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M726.8 140.4 C722.6 111.0 743.6 111.0 741.92 132 C740.24 150.9 760.4 150.9 757.88 129.48 C755.36 108.9 777.2 113.1 773.0 132.84 C769.64 146.28 779.72 147.96 782.24 137.88" fill="none" stroke="#2f8f83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="650.0" y="292.0" width="210.0" height="160.0" rx="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<text x="755.0" y="414.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">풀린 채 손부터 잡음</text>
+<text x="755.0" y="438.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">1%쯤만 일한다</text>
+<path d="M707.0 366.0 C699.0 310.0 739.0 310.0 735.8 350 C732.6 386.0 771.0 386.0 766.2 345.2 C761.4 306.0 803.0 314.0 795.0 351.6 C788.6 377.2 807.8 380.4 812.6 361.2" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="256.0" y1="250.0" x2="325.0" y2="250.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="338.0,250.0 325.0,257.8 325.0,242.2" fill="#22313f"/>
+<text x="297.0" y="232.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">풀기</text>
+<line x1="560.0" y1="235.0" x2="634.0" y2="173.3" stroke="#2f8f83" stroke-width="4" stroke-linecap="round"/>
+<polygon points="644.0,165.0 639.0,179.3 629.0,167.3" fill="#2f8f83"/>
+<line x1="560.0" y1="285.0" x2="634.3" y2="351.3" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="644.0,360.0 629.1,357.2 639.5,345.5" fill="#c0392b"/>
+<text x="560.0" y="372.0" font-size="15.5" fill="#c0392b" text-anchor="middle" font-weight="700">약 속에서</text>
+<text x="560.0" y="392.0" font-size="15.5" fill="#c0392b" text-anchor="middle" font-weight="700">손을 잡는다</text>
+<text x="558.0" y="130.0" font-size="15.5" fill="#2f8f83" text-anchor="middle" font-weight="700">푸는 약을</text>
+<text x="558.0" y="150.0" font-size="15.5" fill="#2f8f83" text-anchor="middle" font-weight="700">치운다</text>
+<line x1="820.0" y1="290.0" x2="820.0" y2="254.0" stroke="#6b55b0" stroke-width="4" stroke-linecap="round"/>
+<polygon points="820.0,241.0 827.8,254.0 812.2,254.0" fill="#6b55b0"/>
+<text x="806.0" y="271.0" font-size="15.5" fill="#6b55b0" text-anchor="end" font-weight="700">조금 풀어 주면 되돌아간다</text>
+<text x="300.0" y="430.0" font-size="16.5" fill="#51606e" text-anchor="middle" font-weight="400">황 여덟 개가 둘씩 손을 잡는 방법은 105가지, 옳은 것은 하나</text>
+<rect x="50.0" y="478.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="508.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">아무도 접어 주지 않았다. 모양의 정보는 순서 안에 있다</text>
+</svg>

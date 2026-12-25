@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">단백질 모양의 네 층</title><desc id="d">아미노산을 꿴 실, 나선과 병풍, 한 가닥의 입체 모양, 여러 가닥이 모인 모양</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">단백질 모양의 네 층</text>
+<rect x="30.0" y="76.0" width="200.0" height="330.0" rx="14" fill="#ffffff" stroke="#d9731a" stroke-width="2"/>
+<text x="130.0" y="110.0" font-size="20" fill="#d9731a" text-anchor="middle" font-weight="700">1차 구조</text>
+<text x="130.0" y="384.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">꿴 순서</text>
+<line x1="229.0" y1="240.0" x2="232.0" y2="240.0" stroke="#8b98a5" stroke-width="4" stroke-linecap="round"/>
+<polygon points="243.0,240.0 232.0,246.6 232.0,233.4" fill="#8b98a5"/>
+<rect x="242.0" y="76.0" width="200.0" height="330.0" rx="14" fill="#ffffff" stroke="#2b6cb0" stroke-width="2"/>
+<text x="342.0" y="110.0" font-size="20" fill="#2b6cb0" text-anchor="middle" font-weight="700">2차 구조</text>
+<text x="342.0" y="384.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">나선과 병풍</text>
+<line x1="441.0" y1="240.0" x2="444.0" y2="240.0" stroke="#8b98a5" stroke-width="4" stroke-linecap="round"/>
+<polygon points="455.0,240.0 444.0,246.6 444.0,233.4" fill="#8b98a5"/>
+<rect x="454.0" y="76.0" width="200.0" height="330.0" rx="14" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/>
+<text x="554.0" y="110.0" font-size="20" fill="#6b55b0" text-anchor="middle" font-weight="700">3차 구조</text>
+<text x="554.0" y="384.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">한 가닥의 모양</text>
+<line x1="653.0" y1="240.0" x2="656.0" y2="240.0" stroke="#8b98a5" stroke-width="4" stroke-linecap="round"/>
+<polygon points="667.0,240.0 656.0,246.6 656.0,233.4" fill="#8b98a5"/>
+<rect x="666.0" y="76.0" width="200.0" height="330.0" rx="14" fill="#ffffff" stroke="#2f8f83" stroke-width="2"/>
+<text x="766.0" y="110.0" font-size="20" fill="#2f8f83" text-anchor="middle" font-weight="700">4차 구조</text>
+<text x="766.0" y="384.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">여럿이 모인 모양</text>
+<line x1="58.0" y1="170.0" x2="82.0" y2="152.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="82.0" y1="152.0" x2="106.0" y2="170.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="106.0" y1="170.0" x2="130.0" y2="152.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="130.0" y1="152.0" x2="154.0" y2="170.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="154.0" y1="170.0" x2="178.0" y2="152.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="178.0" y1="152.0" x2="202.0" y2="170.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="202.0" y1="170.0" x2="202.0" y2="205.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="202.0" y1="205.0" x2="178.0" y2="223.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="178.0" y1="223.0" x2="154.0" y2="205.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="154.0" y1="205.0" x2="130.0" y2="223.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="130.0" y1="223.0" x2="106.0" y2="205.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="106.0" y1="205.0" x2="82.0" y2="223.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="82.0" y1="223.0" x2="58.0" y2="205.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="58.0" y1="205.0" x2="58.0" y2="240.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="58.0" y1="240.0" x2="82.0" y2="258.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="82.0" y1="258.0" x2="106.0" y2="240.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="106.0" y1="240.0" x2="130.0" y2="258.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="130.0" y1="258.0" x2="154.0" y2="240.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="154.0" y1="240.0" x2="178.0" y2="258.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="178.0" y1="258.0" x2="202.0" y2="240.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<circle cx="58.0" cy="170.0" r="10" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="82.0" cy="152.0" r="10" fill="#2b6cb0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="106.0" cy="170.0" r="10" fill="#2f8f83" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="130.0" cy="152.0" r="10" fill="#6b55b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="154.0" cy="170.0" r="10" fill="#c0392b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="178.0" cy="152.0" r="10" fill="#8b98a5" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="202.0" cy="170.0" r="10" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="202.0" cy="205.0" r="10" fill="#2b6cb0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="178.0" cy="223.0" r="10" fill="#2f8f83" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="154.0" cy="205.0" r="10" fill="#6b55b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="130.0" cy="223.0" r="10" fill="#c0392b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="106.0" cy="205.0" r="10" fill="#8b98a5" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="82.0" cy="223.0" r="10" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="58.0" cy="205.0" r="10" fill="#2b6cb0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="58.0" cy="240.0" r="10" fill="#2f8f83" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="82.0" cy="258.0" r="10" fill="#6b55b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="106.0" cy="240.0" r="10" fill="#c0392b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="130.0" cy="258.0" r="10" fill="#8b98a5" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="154.0" cy="240.0" r="10" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="178.0" cy="258.0" r="10" fill="#2b6cb0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="202.0" cy="240.0" r="10" fill="#2f8f83" stroke="#ffffff" stroke-width="1.5"/>
+<text x="130.0" y="310.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">구슬 하나가</text>
+<text x="130.0" y="332.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">아미노산 하나</text>
+<path d="M266 190 C271.6 152.0 294.1 152.0 289.2 190.0 C284.8 212.0 294.1 208.0 303.5 190.0 C309.1 152.0 331.6 152.0 326.8 190.0 C322.2 212.0 331.6 208.0 341.0 190.0 C346.6 152.0 369.1 152.0 364.2 190.0 C359.8 212.0 369.1 208.0 378.5 190.0 C384.1 152.0 406.6 152.0 401.8 190.0 C397.2 212.0 406.6 208.0 416.0 190.0" fill="none" stroke="#d9731a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270 256 L294 270 L318 256 L342 270 L366 256 L390 270 L414 256" fill="none" stroke="#2b6cb0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270 282 L294 296 L318 282 L342 296 L366 282 L390 296 L414 282" fill="none" stroke="#2b6cb0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270 308 L294 322 L318 308 L342 322 L366 308 L390 322 L414 308" fill="none" stroke="#2b6cb0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="342.0" y="348.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">규칙적으로 접힌 토막</text>
+<path d="M487.3 229.2 C473.5 167.1 537.9 146.4 570.1 167.1 C613.8 151.0 639.1 203.9 613.8 236.1 C620.7 282.1 558.6 286.7 537.9 268.3 C503.4 282.1 480.4 261.4 487.3 229.2 Z" fill="#efeafa" stroke="#6b55b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506.8 236.4 C499.6 186.0 535.6 186.0 532.72 222 C529.84 254.4 564.4 254.4 560.08 217.68 C555.76 182.4 593.2 189.6 586.0 223.44 C580.24 246.48 597.52 249.36 601.84 232.08" fill="none" stroke="#6b55b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="554.0" y="332.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">속에 기름 같은 것,</text>
+<text x="554.0" y="354.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">겉에 물과 친한 것</text>
+<path d="M687.72 189.28 C679.8 153.64 716.76 141.76 735.24 153.64 C760.32 144.4 774.84 174.76 760.32 193.24 C764.28 219.64 728.64 222.28 716.76 211.72 C696.96 219.64 683.76 207.76 687.72 189.28 Z" fill="#efeafa" stroke="#6b55b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M769.72 193.28 C761.8 157.64 798.76 145.76 817.24 157.64 C842.32 148.4 856.84 178.76 842.32 197.24 C846.28 223.64 810.64 226.28 798.76 215.72 C778.96 223.64 765.76 211.76 769.72 193.28 Z" fill="#e3f3f0" stroke="#2f8f83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M689.72 269.28 C681.8 233.64 718.76 221.76 737.24 233.64 C762.32 224.4 776.84 254.76 762.32 273.24 C766.28 299.64 730.64 302.28 718.76 291.72 C698.96 299.64 685.76 287.76 689.72 269.28 Z" fill="#e3f3f0" stroke="#2f8f83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M771.72 271.28 C763.8 235.64 800.76 223.76 819.24 235.64 C844.32 226.4 858.84 256.76 844.32 275.24 C848.28 301.64 812.64 304.28 800.76 293.72 C780.96 301.64 767.76 289.76 771.72 271.28 Z" fill="#efeafa" stroke="#6b55b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="766.0" y="340.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">헤모글로빈은 네 덩어리</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">실이 접혀야 도구가 된다 (개념도, 크기는 실제 비율이 아니다)</text>
+</svg>

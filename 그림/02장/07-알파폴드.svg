@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">사람 단백질의 모양을 얼마나 아나</title><desc id="d">실험으로 본 것 17%, 알파폴드가 쓸 만하게 예측한 것 58%, 그 안의 아주 자신 있는 것 36%</desc>
+<rect width="900" height="460" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">사람 단백질의 모양을 얼마나 아나</text>
+<text x="60.0" y="88.0" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">아미노산 자리 100개 가운데</text>
+<text x="250.0" y="148.0" font-size="18" fill="#2f8f83" text-anchor="end" font-weight="700">실험으로 본 것</text>
+<rect x="270.0" y="110.0" width="570.0" height="60.0" rx="4" fill="#f4f6f8" stroke="#c9d1d8" stroke-width="1.5"/>
+<rect x="270.0" y="110.0" width="96.9" height="60.0" rx="4" fill="#cfe9e4" stroke="#2f8f83" stroke-width="2"/>
+<text x="250.0" y="234.0" font-size="18" fill="#2b6cb0" text-anchor="end" font-weight="700">알파폴드의 예측</text>
+<rect x="270.0" y="196.0" width="570.0" height="60.0" rx="4" fill="#f4f6f8" stroke="#c9d1d8" stroke-width="1.5"/>
+<rect x="270.0" y="196.0" width="330.6" height="60.0" rx="4" fill="#cfe3f5" stroke="#2b6cb0" stroke-width="2"/>
+<text x="378.9" y="148.0" font-size="20" fill="#2f8f83" text-anchor="start" font-weight="700">17</text>
+<rect x="270.0" y="196.0" width="205.2" height="60.0" rx="4" fill="#8fbce6" stroke="#2b6cb0" stroke-width="2"/>
+<text x="372.6" y="223.0" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="700">아주 자신 있음</text>
+<text x="372.6" y="245.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">36</text>
+<text x="537.9" y="223.0" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="700">쓸 만함</text>
+<text x="537.9" y="245.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">22</text>
+<text x="720.3" y="223.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="700">자신 없음</text>
+<text x="720.3" y="245.0" font-size="18" fill="#51606e" text-anchor="middle" font-weight="700">42</text>
+<text x="450.0" y="306.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">자신 없는 42 가운데 많은 곳은 원래 정해진 모양이 없는 부분으로 보인다</text>
+<text x="450.0" y="346.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">아주 자신 있는 자리도 10%쯤은 실험과 2옹스트롬 넘게 어긋났다</text>
+<rect x="50.0" y="398.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="428.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">예측은 좋은 가설이고, 가설은 확인해야 한다</text>
+</svg>
