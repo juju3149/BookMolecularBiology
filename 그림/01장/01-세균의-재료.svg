@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">대장균은 무엇으로 되어 있나</title><desc id="d">대장균 무게의 약 70%는 물이다. 마른 무게는 단백질 55%, RNA 20.5%, 지질 9.1%, DNA 3.1%, 그 밖 12.3%</desc>
+<rect width="900" height="470" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">대장균은 무엇으로 되어 있나</text>
+<text x="60.0" y="92.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">전체 무게</text>
+<rect x="60.0" y="106.0" width="546.0" height="70.0" rx="0" fill="#cfe3f5" stroke="#2b6cb0" stroke-width="2"/>
+<rect x="606.0" y="106.0" width="234.0" height="70.0" rx="0" fill="#f7dcc4" stroke="#d9731a" stroke-width="2"/>
+<text x="333.0" y="149.0" font-size="20" fill="#2b6cb0" text-anchor="middle" font-weight="700">물 약 70%</text>
+<text x="723.0" y="149.0" font-size="18" fill="#9a4d0c" text-anchor="middle" font-weight="700">나머지 약 30%</text>
+<path d="M606 176 L60 246 M840 176 L840 246" fill="none" stroke="#b9c2ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.0" y="209.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">물을 뺀 무게</text>
+<rect x="60.0" y="250.0" width="429.0" height="70.0" rx="0" fill="#f3c9a4" stroke="#d9731a" stroke-width="2"/>
+<text x="274.5" y="281.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">단백질</text>
+<text x="274.5" y="305.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">55%</text>
+<rect x="489.0" y="250.0" width="159.9" height="70.0" rx="0" fill="#cfe9e4" stroke="#2f8f83" stroke-width="2"/>
+<text x="569.0" y="281.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">RNA</text>
+<text x="569.0" y="305.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">20.5%</text>
+<rect x="648.9" y="250.0" width="71.0" height="70.0" rx="0" fill="#e3dcf6" stroke="#6b55b0" stroke-width="2"/>
+<text x="684.4" y="281.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">지질</text>
+<text x="684.4" y="305.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">9.1%</text>
+<rect x="719.9" y="250.0" width="24.2" height="70.0" rx="0" fill="#c0392b" stroke="#c0392b" stroke-width="2"/>
+<line x1="732.0" y1="320.0" x2="732.0" y2="344.0" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<text x="732.0" y="364.0" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">DNA 3.1%</text>
+<rect x="744.1" y="250.0" width="95.9" height="70.0" rx="0" fill="#e8ecef" stroke="#8b98a5" stroke-width="2"/>
+<text x="792.0" y="281.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">그 밖</text>
+<text x="792.0" y="305.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">12.3%</text>
+<rect x="50.0" y="408.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="438.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">일꾼은 단백질, 설계도인 DNA는 가볍다. 무대는 물이다</text>
+</svg>
