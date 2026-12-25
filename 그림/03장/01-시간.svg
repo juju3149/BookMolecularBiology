@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">효소가 줄여 주는 시간</title><desc id="d">이산화탄소를 떼는 반응은 저절로 7800만 년, 효소로는 1000분의 18초. 단백질 이음매는 저절로 400년</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">효소가 줄여 주는 시간</text>
+<line x1="90.0" y1="330.0" x2="840.0" y2="330.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="110.0" y1="322.0" x2="110.0" y2="338.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="110.0" y="362.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">0.01초</text>
+<line x1="190.0" y1="322.0" x2="190.0" y2="338.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="190.0" y="362.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1초</text>
+<line x1="332.3" y1="322.0" x2="332.3" y2="338.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="332.3" y="362.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1시간</text>
+<line x1="490.0" y1="322.0" x2="490.0" y2="338.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="490.0" y="362.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1년</text>
+<line x1="610.0" y1="322.0" x2="610.0" y2="338.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="610.0" y="362.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1천 년</text>
+<line x1="730.0" y1="322.0" x2="730.0" y2="338.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="730.0" y="362.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">100만 년</text>
+<line x1="810.0" y1="322.0" x2="810.0" y2="338.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="810.0" y="362.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1억 년</text>
+<circle cx="120.2" cy="200.0" r="13" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<circle cx="805.6" cy="200.0" r="13" fill="#c0392b" stroke="none" stroke-width="2"/>
+<circle cx="594.0" cy="290.0" r="11" fill="#d9731a" stroke="none" stroke-width="2"/>
+<line x1="787.6" y1="200.0" x2="153.2" y2="200.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="140.2,200.0 153.2,192.2 153.2,207.8" fill="#22313f"/>
+<text x="462.9" y="184.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">효소가 줄인 시간</text>
+<text x="106.2" y="160.0" font-size="17" fill="#2f8f83" text-anchor="start" font-weight="700">효소가 있을 때</text>
+<text x="106.2" y="136.0" font-size="17" fill="#2f8f83" text-anchor="start" font-weight="700">1,000분의 18초</text>
+<text x="840.0" y="160.0" font-size="17" fill="#c0392b" text-anchor="end" font-weight="700">가만히 두면</text>
+<text x="840.0" y="136.0" font-size="17" fill="#c0392b" text-anchor="end" font-weight="700">7,800만 년</text>
+<text x="574.0" y="296.0" font-size="16" fill="#d9731a" text-anchor="end" font-weight="700">단백질의 이음매: 약 400년 (1장)</text>
+<text x="450.0" y="90.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">재료 분자에서 이산화탄소 하나를 떼는 일</text>
+<text x="450.0" y="400.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">절반이 진행되는 데 걸리는 시간. 오른쪽으로 갈수록 몇백 배씩 뛰는 눈금</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">효소는 도착점을 바꾸지 않는다. 걸리는 시간만 바꾼다</text>
+</svg>

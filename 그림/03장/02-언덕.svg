@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">효소는 언덕을 낮춘다</title><desc id="d">효소가 없으면 높은 언덕, 있으면 낮은 언덕. 출발점과 도착점의 높이는 같다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">효소는 언덕을 낮춘다</text>
+<line x1="80.0" y1="410.0" x2="80.0" y2="93.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="80.0,80.0 87.8,93.0 72.2,93.0" fill="#22313f"/>
+<line x1="80.0" y1="410.0" x2="850.0" y2="410.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<text x="96.0" y="96.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">에너지</text>
+<text x="450.0" y="398.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">일이 진행되는 방향</text>
+<path d="M120 270 C240 270 280 110 420 110 C560 110 590 350 770 350" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 270 C240 270 300 205 420 205 C540 205 590 350 770 350" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150.0" cy="268.0" r="12" fill="#2b6cb0" stroke="none" stroke-width="2"/>
+<circle cx="750.0" cy="349.0" r="12" fill="#2b6cb0" stroke="none" stroke-width="2"/>
+<text x="150.0" y="304.0" font-size="16.5" fill="#2b6cb0" text-anchor="middle" font-weight="700">출발점</text>
+<text x="750.0" y="384.0" font-size="16.5" fill="#2b6cb0" text-anchor="middle" font-weight="700">도착점</text>
+<text x="420.0" y="94.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">전이 상태 (불편한 중간 모양)</text>
+<text x="590.0" y="170.0" font-size="17" fill="#c0392b" text-anchor="start" font-weight="700">효소가 없을 때</text>
+<text x="420.0" y="240.0" font-size="17" fill="#2f8f83" text-anchor="middle" font-weight="700">효소가 있을 때</text>
+<line x1="420.0" y1="122.0" x2="420.0" y2="179.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="420.0,192.0 412.2,179.0 427.8,179.0" fill="#22313f"/>
+<text x="434.0" y="160.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">낮춘다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">언덕만 낮아지고 출발점과 도착점은 그대로다 (개념도)</text>
+</svg>

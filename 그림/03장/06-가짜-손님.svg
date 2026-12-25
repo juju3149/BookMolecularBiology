@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">효소를 막는 세 가지 방식</title><desc id="d">페니실린은 붙들린 채 안 떨어지고, 아스피린은 입구에 조각을 붙이고, 스타틴은 자리를 다툰다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">효소를 막는 세 가지 방식</text>
+<rect x="30.0" y="76.0" width="272.0" height="334.0" rx="14" fill="#ffffff" stroke="#2b6cb0" stroke-width="2"/>
+<text x="166.0" y="106.0" font-size="20" fill="#2b6cb0" text-anchor="middle" font-weight="700">페니실린</text>
+<text x="166.0" y="132.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">앉아서 안 일어난다</text>
+<path d="M76 246 C76 202 110 196 142 204 L142 248 L190 248 L190 204 C226 196 256 206 256 250 C260 318 216 330 166 330 C116 330 72 318 76 246 Z" fill="#e3eef9" stroke="#2b6cb0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166.0" y="370.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">세균의 겉옷 매듭을</text>
+<text x="166.0" y="392.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">묶는 효소</text>
+<rect x="145.0" y="204.0" width="42.0" height="42.0" rx="4" fill="#c0392b" stroke="#7a1f14" stroke-width="2"/>
+<line x1="166.0" y1="246.0" x2="166.0" y2="262.0" stroke="#7a1f14" stroke-width="5" stroke-linecap="round"/>
+<text x="166.0" y="288.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">단단히 묶임</text>
+<rect x="314.0" y="76.0" width="272.0" height="334.0" rx="14" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/>
+<text x="450.0" y="106.0" font-size="20" fill="#6b55b0" text-anchor="middle" font-weight="700">아스피린</text>
+<text x="450.0" y="132.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">입구에 못을 박는다</text>
+<path d="M360 246 C360 202 394 196 426 204 L426 248 L474 248 L474 204 C510 196 540 206 540 250 C544 318 500 330 450 330 C400 330 356 318 360 246 Z" fill="#efeafa" stroke="#6b55b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450.0" y="370.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">통증 신호를</text>
+<text x="450.0" y="392.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">만드는 효소</text>
+<rect x="427.0" y="216.0" width="14.0" height="20.0" rx="3" fill="#c0392b" stroke="#7a1f14" stroke-width="2"/>
+<rect x="432.0" y="154.0" width="40.0" height="40.0" rx="4" fill="#d9731a" stroke="#a85a10" stroke-width="2"/>
+<text x="450.0" y="288.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">좁아진 입구</text>
+<text x="484.0" y="180.0" font-size="15" fill="#d9731a" text-anchor="start" font-weight="700">못 들어감</text>
+<rect x="598.0" y="76.0" width="272.0" height="334.0" rx="14" fill="#ffffff" stroke="#2f8f83" stroke-width="2"/>
+<text x="734.0" y="106.0" font-size="20" fill="#2f8f83" text-anchor="middle" font-weight="700">스타틴</text>
+<text x="734.0" y="132.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">자리를 두고 다툰다</text>
+<path d="M644 246 C644 202 678 196 710 204 L710 248 L758 248 L758 204 C794 196 824 206 824 250 C828 318 784 330 734 330 C684 330 640 318 644 246 Z" fill="#e3f3f0" stroke="#2f8f83" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="734.0" y="370.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">콜레스테롤을</text>
+<text x="734.0" y="392.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">만드는 효소</text>
+<rect x="678.0" y="154.0" width="40.0" height="40.0" rx="4" fill="#d9731a" stroke="#a85a10" stroke-width="2"/>
+<rect x="752.0" y="154.0" width="40.0" height="40.0" rx="4" fill="#c0392b" stroke="#7a1f14" stroke-width="2"/>
+<text x="672.0" y="180.0" font-size="15" fill="#d9731a" text-anchor="end" font-weight="700">진짜</text>
+<text x="798.0" y="180.0" font-size="15" fill="#c0392b" text-anchor="start" font-weight="700">가짜</text>
+<line x1="708.0" y1="198.0" x2="719.6" y2="209.6" stroke="#d9731a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="726.0,216.0 715.8,213.5 723.5,205.8" fill="#d9731a"/>
+<line x1="762.0" y1="198.0" x2="750.4" y2="209.6" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="744.0,216.0 746.5,205.8 754.2,213.5" fill="#c0392b"/>
+<text x="734.0" y="288.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">먼저 앉는 쪽</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">주황은 진짜 손님, 빨강은 약 (개념도, 모양은 실제와 다르다)</text>
+</svg>

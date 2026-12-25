@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">골짜기에 누운 당 사슬</title><desc id="d">라이소자임의 골짜기에 당 여섯 개가 눕고 네 번째 당이 비틀린다. 네 번째와 다섯 번째 사이가 잘린다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">골짜기에 누운 당 사슬</text>
+<path d="M90 230 C60 330 160 412 300 404 C430 420 560 414 660 402 C800 396 850 310 812 226 C780 190 740 216 716 246 C690 270 620 268 560 276 C500 300 440 298 400 272 C330 262 240 268 200 246 C170 214 120 196 90 230 Z" fill="#efeafa" stroke="#6b55b0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="190.0" y1="196.0" x2="290.0" y2="208.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<line x1="290.0" y1="208.0" x2="390.0" y2="216.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<line x1="390.0" y1="216.0" x2="490.0" y2="240.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<line x1="490.0" y1="240.0" x2="590.0" y2="216.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<line x1="590.0" y1="216.0" x2="690.0" y2="200.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<path d="M222.0 196.0 L206.0 223.7 L174.0 223.7 L158.0 196.0 L174.0 168.3 L206.0 168.3 Z" fill="#fdf0dc" stroke="#d9731a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190.0" y="202.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">1</text>
+<path d="M322.0 208.0 L306.0 235.7 L274.0 235.7 L258.0 208.0 L274.0 180.3 L306.0 180.3 Z" fill="#fdf0dc" stroke="#d9731a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290.0" y="214.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">2</text>
+<path d="M422.0 216.0 L406.0 243.7 L374.0 243.7 L358.0 216.0 L374.0 188.3 L406.0 188.3 Z" fill="#fdf0dc" stroke="#d9731a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="390.0" y="222.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">3</text>
+<path d="M522.3 246.5 L497.1 260.6 L464.7 254.1 L457.7 233.5 L482.9 219.4 L515.3 225.9 Z" fill="#f8c9c3" stroke="#c0392b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490.0" y="246.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">4</text>
+<path d="M622.0 216.0 L606.0 243.7 L574.0 243.7 L558.0 216.0 L574.0 188.3 L606.0 188.3 Z" fill="#fdf0dc" stroke="#d9731a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590.0" y="222.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">5</text>
+<path d="M722.0 200.0 L706.0 227.7 L674.0 227.7 L658.0 200.0 L674.0 172.3 L706.0 172.3 Z" fill="#fdf0dc" stroke="#d9731a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="690.0" y="206.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">6</text>
+<path d="M548 110 L530 180 L546 180 L534 222" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.0" y="112.0" font-size="17" fill="#c0392b" text-anchor="start" font-weight="700">여기서 잘린다</text>
+<line x1="440.0" y1="140.0" x2="472.5" y2="196.5" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="478.0,206.0 466.8,199.8 478.2,193.2" fill="#c0392b"/>
+<text x="430.0" y="132.0" font-size="17" fill="#c0392b" text-anchor="end" font-weight="700">네 번째 당이 비틀린다</text>
+<text x="140.0" y="92.0" font-size="17" fill="#d9731a" text-anchor="start" font-weight="700">세균의 겉옷을 이루는 당 사슬</text>
+<text x="450.0" y="352.0" font-size="19" fill="#6b55b0" text-anchor="middle" font-weight="700">라이소자임의 골짜기</text>
+<text x="450.0" y="380.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">편한 모양이 아니라 비틀린 모양에 맞는다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">휘어진 가지에 맞는 틀이 가지를 부러뜨린다 (개념도)</text>
+</svg>
