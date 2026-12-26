@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">헌 가닥은 어디로 가나</title><desc id="d">반보존, 보존, 분산 세 가지 복제 방법의 첫 세대 결과</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">헌 가닥은 어디로 가나</text>
+<text x="300.0" y="88.0" font-size="17" fill="#51606e" text-anchor="middle" font-weight="700">베끼기 전</text>
+<text x="660.0" y="88.0" font-size="17" fill="#51606e" text-anchor="middle" font-weight="700">한 번 베낀 뒤 (둘)</text>
+<rect x="40.0" y="104.0" width="820.0" height="86.0" rx="12" fill="#fafbfc" stroke="#dfe4e9" stroke-width="1.5"/>
+<text x="60.0" y="138.0" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">반보존</text>
+<text x="60.0" y="164.0" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">하나씩 나누어 가진다</text>
+<line x1="232.0" y1="136.0" x2="368.0" y2="136.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="232.0" y1="152.0" x2="368.0" y2="152.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="394.0" y1="144.0" x2="439.0" y2="144.0" stroke="#8b98a5" stroke-width="4" stroke-linecap="round"/>
+<polygon points="452.0,144.0 439.0,151.8 439.0,136.2" fill="#8b98a5"/>
+<line x1="478.0" y1="136.0" x2="642.0" y2="136.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="478.0" y1="152.0" x2="642.0" y2="152.0" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="672.0" y1="136.0" x2="836.0" y2="136.0" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="672.0" y1="152.0" x2="836.0" y2="152.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<rect x="40.0" y="206.0" width="820.0" height="86.0" rx="12" fill="#fafbfc" stroke="#dfe4e9" stroke-width="1.5"/>
+<text x="60.0" y="240.0" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">보존</text>
+<text x="60.0" y="266.0" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">헌 것끼리, 새것끼리</text>
+<line x1="232.0" y1="238.0" x2="368.0" y2="238.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="232.0" y1="254.0" x2="368.0" y2="254.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="394.0" y1="246.0" x2="439.0" y2="246.0" stroke="#8b98a5" stroke-width="4" stroke-linecap="round"/>
+<polygon points="452.0,246.0 439.0,253.8 439.0,238.2" fill="#8b98a5"/>
+<line x1="478.0" y1="238.0" x2="642.0" y2="238.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="478.0" y1="254.0" x2="642.0" y2="254.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="672.0" y1="238.0" x2="836.0" y2="238.0" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="672.0" y1="254.0" x2="836.0" y2="254.0" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round"/>
+<rect x="40.0" y="308.0" width="820.0" height="86.0" rx="12" fill="#fafbfc" stroke="#dfe4e9" stroke-width="1.5"/>
+<text x="60.0" y="342.0" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">분산</text>
+<text x="60.0" y="368.0" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">토막토막 섞인다</text>
+<line x1="232.0" y1="340.0" x2="368.0" y2="340.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="232.0" y1="356.0" x2="368.0" y2="356.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<line x1="394.0" y1="348.0" x2="439.0" y2="348.0" stroke="#8b98a5" stroke-width="4" stroke-linecap="round"/>
+<polygon points="452.0,348.0 439.0,355.8 439.0,340.2" fill="#8b98a5"/>
+<line x1="478.0" y1="340" x2="510.8" y2="340" stroke="#d9731a" stroke-width="9"/>
+<line x1="510.8" y1="340" x2="543.6" y2="340" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="543.6" y1="340" x2="576.4" y2="340" stroke="#d9731a" stroke-width="9"/>
+<line x1="576.4" y1="340" x2="609.2" y2="340" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="609.2" y1="340" x2="642.0" y2="340" stroke="#d9731a" stroke-width="9"/>
+<line x1="478.0" y1="356" x2="510.8" y2="356" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="510.8" y1="356" x2="543.6" y2="356" stroke="#d9731a" stroke-width="9"/>
+<line x1="543.6" y1="356" x2="576.4" y2="356" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="576.4" y1="356" x2="609.2" y2="356" stroke="#d9731a" stroke-width="9"/>
+<line x1="609.2" y1="356" x2="642.0" y2="356" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="672.0" y1="340" x2="704.8" y2="340" stroke="#d9731a" stroke-width="9"/>
+<line x1="704.8" y1="340" x2="737.6" y2="340" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="737.6" y1="340" x2="770.4" y2="340" stroke="#d9731a" stroke-width="9"/>
+<line x1="770.4" y1="340" x2="803.2" y2="340" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="803.2" y1="340" x2="836.0" y2="340" stroke="#d9731a" stroke-width="9"/>
+<line x1="672.0" y1="356" x2="704.8" y2="356" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="704.8" y1="356" x2="737.6" y2="356" stroke="#d9731a" stroke-width="9"/>
+<line x1="737.6" y1="356" x2="770.4" y2="356" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="770.4" y1="356" x2="803.2" y2="356" stroke="#d9731a" stroke-width="9"/>
+<line x1="803.2" y1="356" x2="836.0" y2="356" stroke="#2b6cb0" stroke-width="5"/>
+<line x1="300.0" y1="418.0" x2="350.0" y2="418.0" stroke="#d9731a" stroke-width="9" stroke-linecap="round"/>
+<text x="362.0" y="424.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">헌 가닥</text>
+<line x1="470.0" y1="418.0" x2="520.0" y2="418.0" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round"/>
+<text x="532.0" y="424.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">새 가닥</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">세 생각은 서로 다른 답을 내놓는다. 그래서 시험할 수 있다</text>
+</svg>

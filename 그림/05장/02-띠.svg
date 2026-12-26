@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">띠의 자리로 후보를 떨어뜨리다</title><desc id="d">한 세대와 두 세대 뒤 세 가지 생각이 예측하는 띠의 위치와 실제 결과</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">띠의 자리로 후보를 떨어뜨리다</text>
+<text x="205.0" y="88.0" font-size="17" fill="#2b6cb0" text-anchor="middle" font-weight="700">반보존의 예측</text>
+<rect x="130.0" y="104.0" width="150.0" height="104.0" rx="12" fill="#eef4fa" stroke="#8b98a5" stroke-width="2"/>
+<rect x="146.0" y="147.0" width="118.0" height="14.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="130.0" y="230.0" width="150.0" height="104.0" rx="12" fill="#eef4fa" stroke="#8b98a5" stroke-width="2"/>
+<rect x="146.0" y="275.5" width="118.0" height="9.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="146.0" y="243.5" width="118.0" height="9.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<text x="391.0" y="88.0" font-size="17" fill="#51606e" text-anchor="middle" font-weight="700">보존의 예측</text>
+<rect x="316.0" y="104.0" width="150.0" height="104.0" rx="12" fill="#eef4fa" stroke="#8b98a5" stroke-width="2"/>
+<rect x="332.0" y="181.5" width="118.0" height="9.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="332.0" y="117.5" width="118.0" height="9.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="316.0" y="230.0" width="150.0" height="104.0" rx="12" fill="#eef4fa" stroke="#8b98a5" stroke-width="2"/>
+<rect x="332.0" y="309.5" width="118.0" height="5.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="332.0" y="241.5" width="118.0" height="13.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<text x="577.0" y="88.0" font-size="17" fill="#51606e" text-anchor="middle" font-weight="700">분산의 예측</text>
+<rect x="502.0" y="104.0" width="150.0" height="104.0" rx="12" fill="#eef4fa" stroke="#8b98a5" stroke-width="2"/>
+<rect x="518.0" y="147.0" width="118.0" height="14.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="502.0" y="230.0" width="150.0" height="104.0" rx="12" fill="#eef4fa" stroke="#8b98a5" stroke-width="2"/>
+<rect x="518.0" y="259.0" width="118.0" height="14.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<text x="763.0" y="88.0" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">실제로 본 것</text>
+<rect x="688.0" y="104.0" width="150.0" height="104.0" rx="12" fill="#fff6df" stroke="#c0392b" stroke-width="3.5"/>
+<rect x="704.0" y="147.0" width="118.0" height="14.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="688.0" y="230.0" width="150.0" height="104.0" rx="12" fill="#fff6df" stroke="#c0392b" stroke-width="3.5"/>
+<rect x="704.0" y="275.5" width="118.0" height="9.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<rect x="704.0" y="243.5" width="118.0" height="9.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<text x="40.0" y="160.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">한 세대</text>
+<text x="40.0" y="286.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">두 세대</text>
+<text x="120.0" y="127.0" font-size="12.5" fill="#51606e" text-anchor="end" font-weight="400">가벼움</text>
+<text x="120.0" y="191.0" font-size="12.5" fill="#51606e" text-anchor="end" font-weight="400">무거움</text>
+<text x="120.0" y="253.0" font-size="12.5" fill="#51606e" text-anchor="end" font-weight="400">가벼움</text>
+<text x="120.0" y="317.0" font-size="12.5" fill="#51606e" text-anchor="end" font-weight="400">무거움</text>
+<text x="391.0" y="360.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">한 세대에서 탈락</text>
+<text x="577.0" y="360.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">두 세대에서 탈락</text>
+<text x="205.0" y="360.0" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">끝까지 맞음</text>
+<text x="450.0" y="404.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">위로 갈수록 가볍다. 막대의 굵기는 DNA의 양을 어림해 그린 것</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">첫 줄이 보존을, 둘째 줄이 분산을 떨어뜨렸다</text>
+</svg>

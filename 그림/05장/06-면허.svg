@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">표는 문이 열리기 전에만 준다</title><desc id="d">복제 전에는 시작 자리에 표를 얹고 복제 중에는 새 표를 주지 않는다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">표는 문이 열리기 전에만 준다</text>
+<text x="50.0" y="96.0" font-size="18" fill="#d9731a" text-anchor="start" font-weight="700">1  복제 전</text>
+<text x="160.0" y="96.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">시작할 수 있는 자리에 표를 얹는다</text>
+<line x1="110.0" y1="140.0" x2="850.0" y2="140.0" stroke="#d9731a" stroke-width="6" stroke-linecap="round"/>
+<line x1="110.0" y1="152.0" x2="850.0" y2="152.0" stroke="#d9731a" stroke-width="6" stroke-linecap="round"/>
+<circle cx="180.0" cy="146.0" r="13" fill="#fff6df" stroke="#d9731a" stroke-width="4"/>
+<text x="180.0" y="152.0" font-size="12.5" fill="#d9731a" text-anchor="middle" font-weight="700">표</text>
+<circle cx="330.0" cy="146.0" r="13" fill="#fff6df" stroke="#d9731a" stroke-width="4"/>
+<text x="330.0" y="152.0" font-size="12.5" fill="#d9731a" text-anchor="middle" font-weight="700">표</text>
+<circle cx="480.0" cy="146.0" r="13" fill="#fff6df" stroke="#d9731a" stroke-width="4"/>
+<text x="480.0" y="152.0" font-size="12.5" fill="#d9731a" text-anchor="middle" font-weight="700">표</text>
+<circle cx="630.0" cy="146.0" r="13" fill="#fff6df" stroke="#d9731a" stroke-width="4"/>
+<text x="630.0" y="152.0" font-size="12.5" fill="#d9731a" text-anchor="middle" font-weight="700">표</text>
+<circle cx="780.0" cy="146.0" r="13" fill="#fff6df" stroke="#d9731a" stroke-width="4"/>
+<text x="780.0" y="152.0" font-size="12.5" fill="#d9731a" text-anchor="middle" font-weight="700">표</text>
+<text x="50.0" y="206.0" font-size="18" fill="#2b6cb0" text-anchor="start" font-weight="700">2  복제 중</text>
+<text x="160.0" y="206.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">표를 쓰고 떠난다. 새 표는 주지 않는다</text>
+<line x1="110.0" y1="259.0" x2="120.0" y2="259.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<line x1="110.0" y1="266.0" x2="120.0" y2="266.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<path d="M120 262 C136 232 224 232 240 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 262 C136 292 224 292 240 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142 250 C154 243 206 243 218 250" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142 274 C154 281 206 281 218 274" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="240.0" y1="259.0" x2="270.0" y2="259.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<line x1="240.0" y1="266.0" x2="270.0" y2="266.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<path d="M270 262 C286 232 374 232 390 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270 262 C286 292 374 292 390 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M292 250 C304 243 356 243 368 250" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M292 274 C304 281 356 281 368 274" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="390.0" y1="259.0" x2="560.0" y2="259.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<line x1="390.0" y1="266.0" x2="560.0" y2="266.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<path d="M560 262 C576 232 684 232 700 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560 262 C576 292 684 292 700 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M582 250 C594 243 666 243 678 250" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M582 274 C594 281 666 281 678 274" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="700.0" y1="259.0" x2="725.0" y2="259.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<line x1="700.0" y1="266.0" x2="725.0" y2="266.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<path d="M725 262 C741 232 819 232 835 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 262 C741 292 819 292 835 262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M747 250 C759 243 801 243 813 250" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M747 274 C759 281 801 281 813 274" fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="835.0" y1="259.0" x2="850.0" y2="259.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<line x1="835.0" y1="266.0" x2="850.0" y2="266.0" stroke="#d9731a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="480.0" cy="262.0" r="13" fill="#fff6df" stroke="#d9731a" stroke-width="4"/>
+<text x="480.0" y="268.0" font-size="12.5" fill="#d9731a" text-anchor="middle" font-weight="700">표</text>
+<text x="480.0" y="298.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">안 쓴 표는 지나가며 뗀다</text>
+<text x="50.0" y="336.0" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">3  복제 뒤</text>
+<text x="160.0" y="336.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">두 벌이 되었고 표는 하나도 없다</text>
+<line x1="110.0" y1="364.0" x2="850.0" y2="364.0" stroke="#d9731a" stroke-width="6" stroke-linecap="round"/>
+<line x1="110.0" y1="373.0" x2="850.0" y2="373.0" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="110.0" y1="392.0" x2="850.0" y2="392.0" stroke="#d9731a" stroke-width="6" stroke-linecap="round"/>
+<line x1="110.0" y1="401.0" x2="850.0" y2="401.0" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round"/>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">표가 없으면 다시 시작할 수 없다. 그래서 한 번만 베낀다</text>
+</svg>

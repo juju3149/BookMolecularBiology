@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세 번 걸러 10억에 한 번</title><desc id="d">글자를 고르기만 하면 10만에 한 번, 모두 거치면 10억에 한 번 틀린다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">세 번 걸러 10억에 한 번</text>
+<line x1="120.0" y1="330.0" x2="780.0" y2="330.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="120.0" y1="324.0" x2="120.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="120.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">1</text>
+<line x1="186.0" y1="324.0" x2="186.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="186.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">10</text>
+<line x1="252.0" y1="324.0" x2="252.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="252.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">100</text>
+<line x1="318.0" y1="324.0" x2="318.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="318.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">1천</text>
+<line x1="384.0" y1="324.0" x2="384.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="384.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">1만</text>
+<line x1="450.0" y1="324.0" x2="450.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="450.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">10만</text>
+<line x1="516.0" y1="324.0" x2="516.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="516.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">100만</text>
+<line x1="582.0" y1="324.0" x2="582.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="582.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">1천만</text>
+<line x1="648.0" y1="324.0" x2="648.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="648.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">1억</text>
+<line x1="714.0" y1="324.0" x2="714.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="714.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">10억</text>
+<line x1="780.0" y1="324.0" x2="780.0" y2="336.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="780.0" y="358.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">100억</text>
+<text x="450.0" y="388.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">몇 글자를 베낄 때마다 한 번 틀리나</text>
+<rect x="120.0" y="96.0" width="264.0" height="40.0" rx="5" fill="#d9731a" stroke="none" stroke-width="0"/>
+<rect x="384.0" y="96.0" width="66.0" height="40.0" rx="5" fill="#d9731a" stroke="#d9731a" stroke-width="2" fill-opacity="0.35"/>
+<text x="134.0" y="123.0" font-size="17" fill="#ffffff" text-anchor="start" font-weight="700">글자 고르기만</text>
+<text x="462.0" y="123.0" font-size="16.5" fill="#d9731a" text-anchor="start" font-weight="700">1만~10만</text>
+<rect x="120.0" y="236.0" width="594.0" height="40.0" rx="5" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<rect x="714.0" y="236.0" width="66.0" height="40.0" rx="5" fill="#2f8f83" stroke="#2f8f83" stroke-width="2" fill-opacity="0.35"/>
+<text x="134.0" y="263.0" font-size="17" fill="#ffffff" text-anchor="start" font-weight="700">교정과 짝 안 맞음 수선까지 모두 거치면</text>
+<text x="792.0" y="263.0" font-size="16.5" fill="#2f8f83" text-anchor="start" font-weight="700"></text>
+<text x="780.0" y="300.0" font-size="16.5" fill="#2f8f83" text-anchor="end" font-weight="700">10억~100억</text>
+<line x1="440.0" y1="146.0" x2="681.6" y2="224.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="694.0,228.0 679.2,231.4 684.0,216.6" fill="#22313f"/>
+<text x="616.0" y="140.0" font-size="16.5" fill="#22313f" text-anchor="start" font-weight="700">두 단계를 모두 잃으면</text>
+<text x="616.0" y="163.0" font-size="16.5" fill="#c0392b" text-anchor="start" font-weight="700">오타가 1만 배 넘게 는다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">한 번에 완벽한 일꾼은 없다. 거르는 단계가 겹쳐 있을 뿐이다</text>
+</svg>

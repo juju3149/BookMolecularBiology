@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">중합효소의 세 가지 고집</title><desc id="d">주형과 프라이머가 있어야 하고 5프라임에서 3프라임 방향으로만 자라는 새 가닥</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">중합효소의 세 가지 고집</text>
+<line x1="76.0" y1="262.0" x2="810.0" y2="262.0" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<text x="62.0" y="268.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">3′</text>
+<text x="822.0" y="268.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">5′</text>
+<rect x="90.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="110.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<rect x="148.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="168.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="206.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="226.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="264.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="284.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="322.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="342.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="380.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="400.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="438.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="458.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<rect x="496.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="516.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="554.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="574.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="612.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="632.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="670.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="690.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<rect x="728.0" y="222.0" width="40.0" height="34.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="748.0" y="246.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<line x1="76.0" y1="170.0" x2="248.0" y2="170.0" stroke="#6b55b0" stroke-width="8" stroke-linecap="round"/>
+<line x1="260.0" y1="170.0" x2="480.0" y2="170.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<rect x="90.0" y="178.0" width="40.0" height="34.0" rx="6" fill="#c9bfea" stroke="none" stroke-width="0"/>
+<text x="110.0" y="202.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">A</text>
+<rect x="148.0" y="178.0" width="40.0" height="34.0" rx="6" fill="#c9bfea" stroke="none" stroke-width="0"/>
+<text x="168.0" y="202.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">T</text>
+<rect x="206.0" y="178.0" width="40.0" height="34.0" rx="6" fill="#c9bfea" stroke="none" stroke-width="0"/>
+<text x="226.0" y="202.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">G</text>
+<rect x="264.0" y="178.0" width="40.0" height="34.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="284.0" y="202.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="322.0" y="178.0" width="40.0" height="34.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="342.0" y="202.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="380.0" y="178.0" width="40.0" height="34.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="400.0" y="202.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<rect x="438.0" y="178.0" width="40.0" height="34.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="458.0" y="202.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<text x="62.0" y="176.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">5′</text>
+<text x="492.0" y="166.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">3′</text>
+<ellipse cx="510" cy="214" rx="84" ry="86" fill="#2f8f83" opacity="0.18"/><ellipse cx="510" cy="214" rx="84" ry="86" fill="none" stroke="#2f8f83" stroke-width="4"/>
+<text x="608.0" y="146.0" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">DNA 중합효소</text>
+<line x1="608.0" y1="176.0" x2="765.0" y2="176.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<polygon points="778.0,176.0 765.0,183.8 765.0,168.2" fill="#22313f"/>
+<text x="620.0" y="204.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">가는 방향</text>
+<rect x="496.0" y="92.0" width="40.0" height="34.0" rx="6" fill="#2b6cb0" stroke="#22313f" stroke-width="2"/>
+<text x="516.0" y="116.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<line x1="516.0" y1="132.0" x2="516.0" y2="162.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="516.0,172.0 510.0,162.0 522.0,162.0" fill="#22313f"/>
+<text x="482.0" y="106.0" font-size="15.5" fill="#22313f" text-anchor="end" font-weight="700">다음 글자</text>
+<rect x="70.0" y="320.0" width="250.0" height="92.0" rx="12" fill="#fafbfc" stroke="#d9731a" stroke-width="2.5"/>
+<circle cx="100.0" cy="352.0" r="15" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="100.0" y="358.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="124.0" y="358.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">본 (주형)</text>
+<text x="94.0" y="394.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">보고 베낄 가닥</text>
+<rect x="340.0" y="320.0" width="250.0" height="92.0" rx="12" fill="#fafbfc" stroke="#6b55b0" stroke-width="2.5"/>
+<circle cx="370.0" cy="352.0" r="15" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="370.0" y="358.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="394.0" y="358.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">첫머리 (프라이머)</text>
+<text x="364.0" y="394.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">이 끝에 이어 붙인다</text>
+<rect x="610.0" y="320.0" width="250.0" height="92.0" rx="12" fill="#fafbfc" stroke="#2b6cb0" stroke-width="2.5"/>
+<circle cx="640.0" cy="352.0" r="15" fill="#2b6cb0" stroke="none" stroke-width="2"/>
+<text x="640.0" y="358.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="664.0" y="358.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">한 방향</text>
+<text x="634.0" y="394.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">늘 3′ 끝에만 붙인다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">맨땅에서는 시작하지 못하고, 거꾸로는 가지 못한다</text>
+</svg>
