@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">도려내고 메우기</title><desc id="d">상처를 찾고 양쪽을 자르고 떼어 내고 남은 가닥을 보고 메우는 네 단계</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">도려내고 메우기</text>
+<circle cx="66.0" cy="116.0" r="16" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="66.0" y="122.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="92.0" y="122.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">휘어진 곳을 찾는다</text>
+<line x1="350.0" y1="136.0" x2="850.0" y2="136.0" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<path d="M350 110 L560 110 Q600.0 76 640 110 L850 110" fill="none" stroke="#2b6cb0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600.0" cy="93.0" r="11" fill="#c0392b" stroke="none" stroke-width="2"/>
+<circle cx="66.0" cy="200.0" r="16" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="66.0" y="206.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="92.0" y="206.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">양쪽을 넉넉히 자른다</text>
+<line x1="350.0" y1="220.0" x2="850.0" y2="220.0" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<line x1="350.0" y1="194.0" x2="512.0" y2="194.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<line x1="688.0" y1="194.0" x2="850.0" y2="194.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<path d="M528 194 L560 194 Q600.0 160 640 194 L672 194" fill="none" stroke="#2b6cb0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="513.0" y1="178.0" x2="527.0" y2="210.0" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<line x1="673.0" y1="178.0" x2="687.0" y2="210.0" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="600.0" cy="177.0" r="11" fill="#c0392b" stroke="none" stroke-width="2"/>
+<circle cx="66.0" cy="284.0" r="16" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="66.0" y="290.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="92.0" y="290.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">조각을 떼어 낸다</text>
+<line x1="350.0" y1="304.0" x2="850.0" y2="304.0" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<line x1="350.0" y1="278.0" x2="512.0" y2="278.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<line x1="688.0" y1="278.0" x2="850.0" y2="278.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<circle cx="66.0" cy="368.0" r="16" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="66.0" y="374.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="92.0" y="374.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">남은 짝을 보고 메운다</text>
+<line x1="350.0" y1="388.0" x2="850.0" y2="388.0" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<line x1="350.0" y1="362.0" x2="514.0" y2="362.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<line x1="686.0" y1="362.0" x2="850.0" y2="362.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<line x1="520.0" y1="362.0" x2="680.0" y2="362.0" stroke="#2f8f83" stroke-width="8" stroke-linecap="round"/>
+<text x="612.0" y="86.0" font-size="15.5" fill="#c0392b" text-anchor="start" font-weight="700">상처</text>
+<text x="600.0" y="410.0" font-size="15.5" fill="#2f8f83" text-anchor="middle" font-weight="700">새로 메운 자리</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">상처의 이름이 아니라 나선이 휜 것을 본다. 답은 남은 가닥에 있다</text>
+</svg>

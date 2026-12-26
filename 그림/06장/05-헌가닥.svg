@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">짝이 안 맞을 때, 누구를 믿나</title><desc id="d">대장균은 메틸 표지가 없는 가닥을, 사람은 끊어진 틈이 있는 가닥을 새 가닥으로 본다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">짝이 안 맞을 때, 누구를 믿나</text>
+<rect x="40.0" y="72.0" width="395.0" height="342.0" rx="14" fill="#fafbfc" stroke="#2b6cb0" stroke-width="3"/>
+<text x="237.0" y="106.0" font-size="19" fill="#2b6cb0" text-anchor="middle" font-weight="700">대장균: 표지를 본다</text>
+<line x1="64.0" y1="190.0" x2="411.0" y2="190.0" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<text x="70.0" y="172.0" font-size="16.5" fill="#d9731a" text-anchor="start" font-weight="700">헌 가닥</text>
+<line x1="64.0" y1="280.0" x2="411.0" y2="280.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<text x="70.0" y="312.0" font-size="16.5" fill="#2b6cb0" text-anchor="start" font-weight="700">새 가닥</text>
+<rect x="223.0" y="197.0" width="34.0" height="34.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="3"/>
+<text x="240.0" y="221.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="223.0" y="239.0" width="34.0" height="34.0" rx="6" fill="#d9731a" stroke="none" stroke-width="3"/>
+<text x="240.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<circle cx="240.0" cy="235.0" r="46" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="294.0" y="241.0" font-size="15.5" fill="#c0392b" text-anchor="start" font-weight="700">짝이 안 맞음</text>
+<circle cx="190.0" cy="177.0" r="9" fill="#fff6df" stroke="#22313f" stroke-width="2.5"/>
+<circle cx="370.0" cy="177.0" r="9" fill="#fff6df" stroke="#22313f" stroke-width="2.5"/>
+<text x="370.0" y="158.0" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="700">표지</text>
+<text x="237.0" y="356.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">새 가닥에는 표지가 아직 없다</text>
+<text x="237.0" y="392.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">그쪽을 도려내고 다시 쓴다</text>
+<rect x="465.0" y="72.0" width="395.0" height="342.0" rx="14" fill="#fafbfc" stroke="#2f8f83" stroke-width="3"/>
+<text x="662.0" y="106.0" font-size="19" fill="#2f8f83" text-anchor="middle" font-weight="700">사람: 끊어진 자리를 본다</text>
+<line x1="489.0" y1="190.0" x2="836.0" y2="190.0" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<text x="495.0" y="172.0" font-size="16.5" fill="#d9731a" text-anchor="start" font-weight="700">헌 가닥</text>
+<line x1="489.0" y1="280.0" x2="557.0" y2="280.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<line x1="577.0" y1="280.0" x2="755.0" y2="280.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<line x1="775.0" y1="280.0" x2="836.0" y2="280.0" stroke="#2b6cb0" stroke-width="8" stroke-linecap="round"/>
+<text x="495.0" y="312.0" font-size="16.5" fill="#2b6cb0" text-anchor="start" font-weight="700">새 가닥</text>
+<rect x="648.0" y="197.0" width="34.0" height="34.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="3"/>
+<text x="665.0" y="221.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="648.0" y="239.0" width="34.0" height="34.0" rx="6" fill="#d9731a" stroke="none" stroke-width="3"/>
+<text x="665.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<circle cx="665.0" cy="235.0" r="46" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="719.0" y="241.0" font-size="15.5" fill="#c0392b" text-anchor="start" font-weight="700">짝이 안 맞음</text>
+<line x1="567.0" y1="326.0" x2="567.0" y2="302.0" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="567.0,292.0 573.0,302.0 561.0,302.0" fill="#c0392b"/>
+<line x1="765.0" y1="326.0" x2="765.0" y2="302.0" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="765.0,292.0 771.0,302.0 759.0,302.0" fill="#c0392b"/>
+<text x="783.0" y="324.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">틈</text>
+<text x="662.0" y="366.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">새 가닥에는 덜 이어진 틈이 있다</text>
+<text x="662.0" y="392.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">그쪽을 도려내고 다시 쓴다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">글자가 아니라 가닥을 보고 고른다. 답은 헌 가닥 쪽이다</text>
+</svg>

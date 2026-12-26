@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">DNA는 왜 U 대신 T를 쓸까</title><desc id="d">T를 쓰는 책에서는 U가 상한 C임을 알 수 있지만 U를 쓰는 책에서는 가릴 수 없다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">DNA는 왜 U 대신 T를 쓸까</text>
+<text x="450.0" y="86.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">C는 물속에서 저절로 U가 된다</text>
+<rect x="360.0" y="98.0" width="40.0" height="40.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="3"/>
+<text x="380.0" y="125.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<line x1="412.0" y1="118.0" x2="475.0" y2="118.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="488.0,118.0 475.0,125.8 475.0,110.2" fill="#22313f"/>
+<rect x="500.0" y="98.0" width="40.0" height="40.0" rx="6" fill="#6b55b0" stroke="none" stroke-width="3"/>
+<text x="520.0" y="125.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<rect x="40.0" y="158.0" width="395.0" height="246.0" rx="14" fill="#fafbfc" stroke="#c0392b" stroke-width="3"/>
+<text x="237.0" y="190.0" font-size="19" fill="#c0392b" text-anchor="middle" font-weight="700">만약 U를 쓰는 책이라면</text>
+<rect x="78.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#c0392b" stroke="none" stroke-width="3"/>
+<text x="98.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="134.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#6b55b0" stroke="none" stroke-width="3"/>
+<text x="154.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<text x="154.0" y="308.0" font-size="26" fill="#c0392b" text-anchor="middle" font-weight="700">?</text>
+<rect x="190.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="3"/>
+<text x="210.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="246.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#6b55b0" stroke="none" stroke-width="3"/>
+<text x="266.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<text x="266.0" y="308.0" font-size="26" fill="#c0392b" text-anchor="middle" font-weight="700">?</text>
+<rect x="302.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="3"/>
+<text x="322.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="358.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#6b55b0" stroke="none" stroke-width="3"/>
+<text x="378.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<text x="378.0" y="308.0" font-size="26" fill="#c0392b" text-anchor="middle" font-weight="700">?</text>
+<text x="237.0" y="358.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">어느 U가 상한 C인지 알 수 없다</text>
+<rect x="465.0" y="158.0" width="395.0" height="246.0" rx="14" fill="#fafbfc" stroke="#2f8f83" stroke-width="3"/>
+<text x="662.0" y="190.0" font-size="19" fill="#2f8f83" text-anchor="middle" font-weight="700">T를 쓰는 실제 DNA</text>
+<rect x="503.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#c0392b" stroke="none" stroke-width="3"/>
+<text x="523.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="559.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#d9731a" stroke="none" stroke-width="3"/>
+<text x="579.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<circle cx="596.0" cy="238.0" r="8" fill="#fff6df" stroke="#22313f" stroke-width="2"/>
+<rect x="615.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="3"/>
+<text x="635.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="671.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#6b55b0" stroke="none" stroke-width="3"/>
+<text x="691.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<circle cx="691.0" cy="256.0" r="30" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="691.0" y="312.0" font-size="15.5" fill="#c0392b" text-anchor="middle" font-weight="700">상한 C</text>
+<rect x="727.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="3"/>
+<text x="747.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="783.0" y="236.0" width="40.0" height="40.0" rx="6" fill="#d9731a" stroke="none" stroke-width="3"/>
+<text x="803.0" y="263.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">T</text>
+<circle cx="820.0" cy="238.0" r="8" fill="#fff6df" stroke="#22313f" stroke-width="2"/>
+<text x="662.0" y="358.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">U는 모두 상한 C다. 찾아서 도려낸다</text>
+<circle cx="490.0" cy="384.0" r="8" fill="#fff6df" stroke="#22313f" stroke-width="2"/>
+<text x="506.0" y="390.0" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">T에만 달린 표지 (메틸기)</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">작은 표지 하나가 본래 글자와 상한 글자를 가른다</text>
+</svg>

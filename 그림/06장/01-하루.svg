@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">하루에 생기는 상처, 남는 상처</title><desc id="d">글자가 빠지는 상처 2천에서 1만 번, C가 U로 바뀌는 상처 100에서 300번</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">하루에 생기는 상처, 남는 상처</text>
+<line x1="250.0" y1="300.0" x2="810.0" y2="300.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<line x1="250.0" y1="293.0" x2="250.0" y2="307.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="250.0" y="330.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">1</text>
+<line x1="385.0" y1="293.0" x2="385.0" y2="307.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="385.0" y="330.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">10</text>
+<line x1="520.0" y1="293.0" x2="520.0" y2="307.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="520.0" y="330.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">100</text>
+<line x1="655.0" y1="293.0" x2="655.0" y2="307.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="655.0" y="330.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">1천</text>
+<line x1="790.0" y1="293.0" x2="790.0" y2="307.0" stroke="#22313f" stroke-width="2" stroke-linecap="round"/>
+<text x="790.0" y="330.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">1만</text>
+<text x="232.0" y="120.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">글자가 빠진다</text>
+<text x="232.0" y="142.0" font-size="14.5" fill="#51606e" text-anchor="end" font-weight="400">A와 G가 떨어짐</text>
+<rect x="250.0" y="100.0" width="445.6" height="46.0" rx="5" fill="#c0392b" stroke="none" stroke-width="0"/>
+<rect x="695.6" y="100.0" width="94.4" height="46.0" rx="5" fill="#c0392b" stroke="#c0392b" stroke-width="2" fill-opacity="0.35"/>
+<text x="266.0" y="130.0" font-size="18" fill="#ffffff" text-anchor="start" font-weight="700">2,000~1만 번</text>
+<text x="232.0" y="210.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">글자가 바뀐다</text>
+<text x="232.0" y="232.0" font-size="14.5" fill="#51606e" text-anchor="end" font-weight="400">C가 U로</text>
+<rect x="250.0" y="190.0" width="270.0" height="46.0" rx="5" fill="#6b55b0" stroke="none" stroke-width="0"/>
+<rect x="520.0" y="190.0" width="64.4" height="46.0" rx="5" fill="#6b55b0" stroke="#6b55b0" stroke-width="2" fill-opacity="0.35"/>
+<text x="266.0" y="220.0" font-size="18" fill="#ffffff" text-anchor="start" font-weight="700">100~300번</text>
+<text x="520.0" y="362.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">세포 하나에서 하루에 생기는 횟수 (어림값)</text>
+<text x="450.0" y="406.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">자료마다 값이 다르다. 진한 막대는 작은 값, 옅은 막대까지가 큰 값</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">이렇게 생긴 변화 가운데 영영 남는 것은 1,000에 하나도 안 된다</text>
+</svg>
