@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">홈 바닥에 찍힌 점자</title><desc id="d">네 염기쌍이 넓은 홈과 좁은 홈에서 보이는 수소결합 무늬</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">홈 바닥에 찍힌 점자</text>
+<text x="180.0" y="92.0" font-size="16.5" fill="#51606e" text-anchor="middle" font-weight="700">염기쌍</text>
+<text x="380.0" y="92.0" font-size="17.5" fill="#2f8f83" text-anchor="middle" font-weight="700">넓은 홈에서 보이는 무늬</text>
+<text x="690.0" y="92.0" font-size="17.5" fill="#6b55b0" text-anchor="middle" font-weight="700">좁은 홈에서 보이는 무늬</text>
+<rect x="120.0" y="108.0" width="120.0" height="48.0" rx="10" fill="#fafbfc" stroke="#c4ccd4" stroke-width="2"/>
+<text x="180.0" y="139.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">A-T</text>
+<circle cx="305.0" cy="132.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="355.0" cy="132.0" r="17" fill="#2b6cb0" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="405.0" cy="132.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="455.0" cy="132.0" r="17" fill="#f0c75e" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="640.0" cy="132.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="690.0" cy="132.0" r="17" fill="#c4ccd4" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="740.0" cy="132.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<rect x="120.0" y="170.0" width="120.0" height="48.0" rx="10" fill="#fafbfc" stroke="#c4ccd4" stroke-width="2"/>
+<text x="180.0" y="201.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">T-A</text>
+<circle cx="305.0" cy="194.0" r="17" fill="#f0c75e" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="355.0" cy="194.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="405.0" cy="194.0" r="17" fill="#2b6cb0" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="455.0" cy="194.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="640.0" cy="194.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="690.0" cy="194.0" r="17" fill="#c4ccd4" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="740.0" cy="194.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<rect x="120.0" y="232.0" width="120.0" height="48.0" rx="10" fill="#fafbfc" stroke="#c4ccd4" stroke-width="2"/>
+<text x="180.0" y="263.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">G-C</text>
+<circle cx="305.0" cy="256.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="355.0" cy="256.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="405.0" cy="256.0" r="17" fill="#2b6cb0" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="455.0" cy="256.0" r="17" fill="#c4ccd4" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="640.0" cy="256.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="690.0" cy="256.0" r="17" fill="#2b6cb0" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="740.0" cy="256.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<rect x="120.0" y="294.0" width="120.0" height="48.0" rx="10" fill="#fafbfc" stroke="#c4ccd4" stroke-width="2"/>
+<text x="180.0" y="325.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">C-G</text>
+<circle cx="305.0" cy="318.0" r="17" fill="#c4ccd4" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="355.0" cy="318.0" r="17" fill="#2b6cb0" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="405.0" cy="318.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="455.0" cy="318.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="640.0" cy="318.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="690.0" cy="318.0" r="17" fill="#2b6cb0" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="740.0" cy="318.0" r="17" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<line x1="776.0" y1="116.0" x2="776.0" y2="210.0" stroke="#6b55b0" stroke-width="4" stroke-linecap="round"/>
+<text x="790.0" y="169.0" font-size="18" fill="#6b55b0" text-anchor="start" font-weight="700">같다</text>
+<line x1="776.0" y1="240.0" x2="776.0" y2="334.0" stroke="#6b55b0" stroke-width="4" stroke-linecap="round"/>
+<text x="790.0" y="293.0" font-size="18" fill="#6b55b0" text-anchor="start" font-weight="700">같다</text>
+<circle cx="110.0" cy="396.0" r="10" fill="#c0392b" stroke="#22313f" stroke-width="1.5"/>
+<text x="128.0" y="402.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">수소를 받는 자리</text>
+<circle cx="294.0" cy="396.0" r="10" fill="#2b6cb0" stroke="#22313f" stroke-width="1.5"/>
+<text x="312.0" y="402.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">수소를 주는 자리</text>
+<circle cx="478.0" cy="396.0" r="10" fill="#f0c75e" stroke="#22313f" stroke-width="1.5"/>
+<text x="496.0" y="402.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">메틸기(기름진 혹)</text>
+<circle cx="662.0" cy="396.0" r="10" fill="#c4ccd4" stroke="#22313f" stroke-width="1.5"/>
+<text x="680.0" y="402.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">특징 없는 수소</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">넓은 홈을 더듬으면 네 글자를 모두 가릴 수 있다</text>
+</svg>

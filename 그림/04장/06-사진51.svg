@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">사진 51에서 읽는 세 가지</title><desc id="d">가운데 X자는 나선, 가로줄 간격은 한 바퀴 열 층, 비어 있는 네 번째 줄은 어긋난 두 가닥</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">사진 51에서 읽는 세 가지</text>
+<circle cx="270.0" cy="248.0" r="176" fill="#e9edf1" stroke="#8b98a5" stroke-width="2"/>
+<ellipse cx="251.0" cy="232.4" rx="11.2" ry="5.5" fill="#22313f" opacity="0.86"/>
+<ellipse cx="289.0" cy="232.4" rx="11.2" ry="5.5" fill="#22313f" opacity="0.86"/>
+<ellipse cx="251.0" cy="263.6" rx="11.2" ry="5.5" fill="#22313f" opacity="0.86"/>
+<ellipse cx="289.0" cy="263.6" rx="11.2" ry="5.5" fill="#22313f" opacity="0.86"/>
+<ellipse cx="236.0" cy="216.8" rx="12.4" ry="5.5" fill="#22313f" opacity="0.77"/>
+<ellipse cx="304.0" cy="216.8" rx="12.4" ry="5.5" fill="#22313f" opacity="0.77"/>
+<ellipse cx="236.0" cy="279.2" rx="12.4" ry="5.5" fill="#22313f" opacity="0.77"/>
+<ellipse cx="304.0" cy="279.2" rx="12.4" ry="5.5" fill="#22313f" opacity="0.77"/>
+<ellipse cx="221.0" cy="201.2" rx="13.6" ry="5.5" fill="#22313f" opacity="0.68"/>
+<ellipse cx="319.0" cy="201.2" rx="13.6" ry="5.5" fill="#22313f" opacity="0.68"/>
+<ellipse cx="221.0" cy="294.8" rx="13.6" ry="5.5" fill="#22313f" opacity="0.68"/>
+<ellipse cx="319.0" cy="294.8" rx="13.6" ry="5.5" fill="#22313f" opacity="0.68"/>
+<ellipse cx="191.0" cy="170.0" rx="16.0" ry="5.5" fill="#22313f" opacity="0.50"/>
+<ellipse cx="349.0" cy="170.0" rx="16.0" ry="5.5" fill="#22313f" opacity="0.50"/>
+<ellipse cx="191.0" cy="326.0" rx="16.0" ry="5.5" fill="#22313f" opacity="0.50"/>
+<ellipse cx="349.0" cy="326.0" rx="16.0" ry="5.5" fill="#22313f" opacity="0.50"/>
+<path d="M224 98.0 Q270 84.0 316 98.0" fill="none" stroke="#22313f" stroke-width="13" stroke-linecap="round"/>
+<line x1="150.0" y1="185.6" x2="390.0" y2="185.6" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+<path d="M224 398.0 Q270 412.0 316 398.0" fill="none" stroke="#22313f" stroke-width="13" stroke-linecap="round"/>
+<line x1="150.0" y1="310.4" x2="390.0" y2="310.4" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="270.0" cy="248.0" r="9" fill="#ffffff" stroke="#8b98a5" stroke-width="2"/>
+<line x1="328.0" y1="94.0" x2="500.0" y2="106.0" stroke="#2b6cb0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="516.0" cy="106.0" r="15" fill="#2b6cb0" stroke="none" stroke-width="2"/>
+<text x="516.0" y="112.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="542.0" y="112.0" font-size="18" fill="#2b6cb0" text-anchor="start" font-weight="700">맨 위와 아래의 진한 띠</text>
+<text x="542.0" y="137.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">층과 층 사이 0.34nm</text>
+<line x1="394.0" y1="185.6" x2="500.0" y2="206.0" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="516.0" cy="206.0" r="15" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="516.0" y="212.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="542.0" y="212.0" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">네 번째 줄이 비었다</text>
+<text x="542.0" y="237.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">두 가닥이 어긋나 물결이 지워진다</text>
+<line x1="336.0" y1="294.8" x2="500.0" y2="306.0" stroke="#2f8f83" stroke-width="2" stroke-linecap="round"/>
+<circle cx="516.0" cy="306.0" r="15" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="516.0" y="312.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="542.0" y="312.0" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">X자로 늘어선 점</text>
+<text x="542.0" y="337.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">나선이라는 표시</text>
+<text x="542.0" y="378.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">가운데서 띠까지 가로줄 간격이 열 칸</text>
+<text x="542.0" y="402.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">→ 한 바퀴에 열 층, 3.4nm</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">실제 사진이 아니라 특징만 옮긴 그림이다. 숫자는 계산해야 나온다</text>
+</svg>

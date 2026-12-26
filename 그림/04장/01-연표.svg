@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">물질을 찾고, 뜻을 알기까지</title><desc id="d">1869년 뉴클레인에서 1953년 이중 나선까지의 연표</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">물질을 찾고, 뜻을 알기까지</text>
+<line x1="70.0" y1="250.0" x2="850.0" y2="250.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<line x1="122.2" y1="250.0" x2="122.2" y2="178.0" stroke="#6b55b0" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="122.2" cy="250.0" r="9" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="112.2" y="124.0" font-size="18" fill="#6b55b0" text-anchor="start" font-weight="700">1869년</text>
+<text x="112.2" y="146.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">미셰르</text>
+<text x="112.2" y="168.0" font-size="15.5" fill="#51606e" text-anchor="start" font-weight="400">고름 붕대의 뉴클레인</text>
+<line x1="138.3" y1="250.0" x2="138.3" y2="322.0" stroke="#6b55b0" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="138.3" cy="250.0" r="9" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="128.3" y="342.0" font-size="18" fill="#6b55b0" text-anchor="start" font-weight="700">1871년</text>
+<text x="128.3" y="364.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">논문이 실림</text>
+<text x="128.3" y="386.0" font-size="15.5" fill="#51606e" text-anchor="start" font-weight="400">2년 동안 확인한 뒤</text>
+<line x1="596.7" y1="250.0" x2="596.7" y2="178.0" stroke="#d9731a" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="596.7" cy="250.0" r="9" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="556.7" y="124.0" font-size="18" fill="#d9731a" text-anchor="middle" font-weight="700">1928년</text>
+<text x="556.7" y="146.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">그리피스</text>
+<text x="556.7" y="168.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">죽은 균이 산 균을 바꿈</text>
+<line x1="725.4" y1="250.0" x2="725.4" y2="322.0" stroke="#2b6cb0" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="725.4" cy="250.0" r="9" fill="#2b6cb0" stroke="none" stroke-width="2"/>
+<text x="663.4" y="342.0" font-size="18" fill="#2b6cb0" text-anchor="middle" font-weight="700">1944년</text>
+<text x="663.4" y="364.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">에이버리</text>
+<text x="663.4" y="386.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">효소로 범인을 좁힘</text>
+<line x1="789.8" y1="250.0" x2="789.8" y2="178.0" stroke="#2f8f83" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="789.8" cy="250.0" r="9" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="769.8" y="124.0" font-size="18" fill="#2f8f83" text-anchor="middle" font-weight="700">1952년</text>
+<text x="769.8" y="146.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">허시와 체이스</text>
+<text x="769.8" y="168.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">믹서기 실험</text>
+<line x1="797.8" y1="250.0" x2="797.8" y2="322.0" stroke="#c0392b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="797.8" cy="250.0" r="9" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="817.8" y="342.0" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">1953년</text>
+<text x="817.8" y="364.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">왓슨과 크릭</text>
+<text x="817.8" y="386.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">이중 나선</text>
+<line x1="162.4" y1="225.0" x2="690.3" y2="225.0" stroke="#8b98a5" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="701.3,225.0 690.3,231.6 690.3,218.4" fill="#8b98a5"/>
+<text x="355.4" y="214.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">75년</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">물건을 찾은 때와 그 뜻을 안 때는 다르다</text>
+</svg>

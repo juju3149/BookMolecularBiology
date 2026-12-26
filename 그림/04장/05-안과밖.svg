@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">인산은 안쪽인가, 바깥쪽인가</title><desc id="d">폴링의 삼중 나선은 인산이 가운데, 왓슨과 크릭의 이중 나선은 인산이 바깥</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">인산은 안쪽인가, 바깥쪽인가</text>
+<circle cx="240.0" cy="230.0" r="140" fill="#fafbfc" stroke="#c4ccd4" stroke-width="2"/>
+<circle cx="240.0" cy="203.0" r="20" fill="#f8c9c3" stroke="#c0392b" stroke-width="3"/>
+<rect x="231.0" y="201.0" width="18.0" height="4.0" rx="0" fill="#c0392b" stroke="none" stroke-width="2"/>
+<circle cx="240.0" cy="160.0" r="17" fill="#e6e1f5" stroke="#6b55b0" stroke-width="3"/>
+<rect x="214.0" y="104.0" width="52" height="26" rx="5" fill="#cfe9e4" stroke="#2f8f83" stroke-width="3" transform="rotate(-90 240.0 117.0)"/>
+<circle cx="263.4" cy="243.5" r="20" fill="#f8c9c3" stroke="#c0392b" stroke-width="3"/>
+<rect x="254.4" y="241.5" width="18.0" height="4.0" rx="0" fill="#c0392b" stroke="none" stroke-width="2"/>
+<circle cx="300.6" cy="265.0" r="17" fill="#e6e1f5" stroke="#6b55b0" stroke-width="3"/>
+<rect x="311.9" y="273.5" width="52" height="26" rx="5" fill="#cfe9e4" stroke="#2f8f83" stroke-width="3" transform="rotate(30 337.9 286.5)"/>
+<circle cx="216.6" cy="243.5" r="20" fill="#f8c9c3" stroke="#c0392b" stroke-width="3"/>
+<rect x="207.6" y="241.5" width="18.0" height="4.0" rx="0" fill="#c0392b" stroke="none" stroke-width="2"/>
+<circle cx="179.4" cy="265.0" r="17" fill="#e6e1f5" stroke="#6b55b0" stroke-width="3"/>
+<rect x="116.1" y="273.5" width="52" height="26" rx="5" fill="#cfe9e4" stroke="#2f8f83" stroke-width="3" transform="rotate(150 142.1 286.5)"/>
+<text x="240.0" y="398.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">폴링과 코리 (1953년 2월)</text>
+<text x="240.0" y="422.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">가운데서 음전기가 서로 민다</text>
+<circle cx="650.0" cy="230.0" r="140" fill="#fafbfc" stroke="#c4ccd4" stroke-width="2"/>
+<rect x="596.0" y="215.0" width="51.0" height="30.0" rx="5" fill="#cfe9e4" stroke="#2f8f83" stroke-width="3"/>
+<line x1="596.0" y1="230.0" x2="574.0" y2="246.0" stroke="#6b55b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="574.0" cy="246.0" r="17" fill="#e6e1f5" stroke="#6b55b0" stroke-width="3"/>
+<circle cx="542.0" cy="268.0" r="20" fill="#f8c9c3" stroke="#c0392b" stroke-width="3"/>
+<rect x="533.0" y="266.0" width="18.0" height="4.0" rx="0" fill="#c0392b" stroke="none" stroke-width="2"/>
+<line x1="566.0" y1="250.0" x2="554.0" y2="260.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<rect x="653.0" y="215.0" width="51.0" height="30.0" rx="5" fill="#cfe9e4" stroke="#2f8f83" stroke-width="3"/>
+<line x1="704.0" y1="230.0" x2="726.0" y2="246.0" stroke="#6b55b0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="726.0" cy="246.0" r="17" fill="#e6e1f5" stroke="#6b55b0" stroke-width="3"/>
+<circle cx="758.0" cy="268.0" r="20" fill="#f8c9c3" stroke="#c0392b" stroke-width="3"/>
+<rect x="749.0" y="266.0" width="18.0" height="4.0" rx="0" fill="#c0392b" stroke="none" stroke-width="2"/>
+<line x1="734.0" y1="250.0" x2="746.0" y2="260.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<text x="650.0" y="398.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">왓슨과 크릭 (1953년 4월)</text>
+<text x="650.0" y="422.0" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">음전기는 바깥에서 물과 만난다</text>
+<circle cx="420.0" cy="120.0" r="9" fill="#f8c9c3" stroke="#c0392b" stroke-width="3"/>
+<text x="437.0" y="126.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">인산</text>
+<circle cx="420.0" cy="152.0" r="9" fill="#e6e1f5" stroke="#6b55b0" stroke-width="3"/>
+<text x="437.0" y="158.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">당</text>
+<circle cx="420.0" cy="184.0" r="9" fill="#cfe9e4" stroke="#2f8f83" stroke-width="3"/>
+<text x="437.0" y="190.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">염기</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">위에서 내려다본 단면을 단순하게 그린 것 (개념도)</text>
+</svg>
