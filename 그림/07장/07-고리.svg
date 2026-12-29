@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">닭과 달걀의 고리를 푸는 생각</title><desc id="d">DNA와 단백질은 서로를 필요로 하지만 RNA는 글자를 담고 일도 할 수 있다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">닭과 달걀의 고리를 푸는 생각</text>
+<rect x="40.0" y="72.0" width="430.0" height="342.0" rx="14" fill="#fafbfc" stroke="#9aa5b1" stroke-width="3"/>
+<text x="255.0" y="106.0" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">지금의 세포</text>
+<circle cx="130.0" cy="235.0" r="56" fill="#fdf0e2" stroke="#d9731a" stroke-width="4"/>
+<text x="130.0" y="232.0" font-size="20" fill="#d9731a" text-anchor="middle" font-weight="700">DNA</text>
+<text x="130.0" y="254.0" font-size="12.5" fill="#51606e" text-anchor="middle" font-weight="400">글자를 담는다</text>
+<circle cx="380.0" cy="235.0" r="56" fill="#e3f1ee" stroke="#2f8f83" stroke-width="4"/>
+<text x="380.0" y="232.0" font-size="19" fill="#2f8f83" text-anchor="middle" font-weight="700">단백질</text>
+<text x="380.0" y="254.0" font-size="12.5" fill="#51606e" text-anchor="middle" font-weight="400">일을 한다</text>
+<path d="M160 178 Q255 128 340 176" fill="none" stroke="#22313f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="336.0" y1="173.0" x2="335.8" y2="172.9" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="346.0,181.0 331.0,179.0 340.7,166.8" fill="#22313f"/>
+<text x="255.0" y="184.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">만드는 법을 적어 둔다</text>
+<path d="M350 292 Q255 342 170 294" fill="none" stroke="#22313f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="174.0" y1="297.0" x2="174.2" y2="297.1" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="164.0,289.0 179.0,291.0 169.3,303.2" fill="#22313f"/>
+<text x="255.0" y="298.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">베끼는 일을 한다</text>
+<text x="255.0" y="384.0" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">서로가 먼저 있어야 한다</text>
+<rect x="500.0" y="72.0" width="360.0" height="342.0" rx="14" fill="#fafbfc" stroke="#6b55b0" stroke-width="3"/>
+<text x="680.0" y="106.0" font-size="19" fill="#6b55b0" text-anchor="middle" font-weight="700">RNA 세계 (가설)</text>
+<circle cx="680.0" cy="240.0" r="74" fill="#efebf8" stroke="#6b55b0" stroke-width="4"/>
+<text x="680.0" y="232.0" font-size="24" fill="#6b55b0" text-anchor="middle" font-weight="700">RNA</text>
+<text x="680.0" y="258.0" font-size="13" fill="#51606e" text-anchor="middle" font-weight="400">글자도 담고 일도 한다</text>
+<path d="M742 198 C840 150 840 330 746 282" fill="none" stroke="#6b55b0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="752.0" y1="286.0" x2="752.7" y2="286.5" stroke="#6b55b0" stroke-width="4" stroke-linecap="round"/>
+<polygon points="742.0,279.0 757.1,280.1 748.2,292.8" fill="#6b55b0"/>
+<text x="832.0" y="172.0" font-size="15.5" fill="#6b55b0" text-anchor="end" font-weight="700">스스로 베낀다?</text>
+<text x="680.0" y="350.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">QT45: 72일에 0.2%쯤</text>
+<text x="680.0" y="382.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">아직 고리는 닫히지 않았다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">혼자 두 몫을 하면 누가 먼저냐는 물음이 사라진다</text>
+</svg>
