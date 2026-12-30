@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">사진 속의 세 고리</title><desc id="d">RNA와 짝이 맞는 네 곳은 붙고 RNA에 없는 DNA 세 토막은 고리로 불거진다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">사진 속의 세 고리</text>
+<line x1="90.0" y1="281.0" x2="190.0" y2="281.0" stroke="#d9731a" stroke-width="7" stroke-linecap="round"/>
+<line x1="90.0" y1="299.0" x2="190.0" y2="299.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<line x1="290.0" y1="281.0" x2="360.0" y2="281.0" stroke="#d9731a" stroke-width="7" stroke-linecap="round"/>
+<line x1="290.0" y1="299.0" x2="360.0" y2="299.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<line x1="460.0" y1="281.0" x2="530.0" y2="281.0" stroke="#d9731a" stroke-width="7" stroke-linecap="round"/>
+<line x1="460.0" y1="299.0" x2="530.0" y2="299.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<line x1="630.0" y1="281.0" x2="810.0" y2="281.0" stroke="#d9731a" stroke-width="7" stroke-linecap="round"/>
+<line x1="630.0" y1="299.0" x2="810.0" y2="299.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<path d="M190 281 C150 140 330 140 290 281" fill="none" stroke="#d9731a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240.0" cy="200.0" r="17" fill="#fff6df" stroke="#22313f" stroke-width="2"/>
+<text x="240.0" y="206.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">1</text>
+<line x1="190.0" y1="299.0" x2="290.0" y2="299.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<path d="M360 281 C320 140 500 140 460 281" fill="none" stroke="#d9731a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="410.0" cy="200.0" r="17" fill="#fff6df" stroke="#22313f" stroke-width="2"/>
+<text x="410.0" y="206.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">2</text>
+<line x1="360.0" y1="299.0" x2="460.0" y2="299.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<path d="M530 281 C490 140 670 140 630 281" fill="none" stroke="#d9731a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="580.0" cy="200.0" r="17" fill="#fff6df" stroke="#22313f" stroke-width="2"/>
+<text x="580.0" y="206.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">3</text>
+<line x1="530.0" y1="299.0" x2="630.0" y2="299.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<text x="240.0" y="128.0" font-size="17" fill="#d9731a" text-anchor="middle" font-weight="700">DNA 고리</text>
+<line x1="240.0" y1="138.0" x2="240.0" y2="166.0" stroke="#d9731a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="240.0,176.0 234.0,166.0 246.0,166.0" fill="#d9731a"/>
+<text x="450.0" y="346.0" font-size="17" fill="#6b55b0" text-anchor="middle" font-weight="700">이어진 RNA 한 줄</text>
+<text x="720.0" y="262.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">짝이 맞아 붙은 곳</text>
+<text x="450.0" y="396.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">고리 하나 = 메모에는 없는 DNA 토막 하나</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">유전자의 글은 네 토막이고, 그 사이의 셋은 잘려 나갔다 (개념도)</text>
+</svg>

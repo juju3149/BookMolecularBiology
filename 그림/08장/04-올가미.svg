@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">두 걸음에 자르고 잇는다</title><desc id="d">인트론의 A가 머리를 물어 올가미가 되고 앞 엑손이 뒤 엑손과 이어진다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">두 걸음에 자르고 잇는다</text>
+<circle cx="62.0" cy="122.0" r="17" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="62.0" y="128.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">0</text>
+<text x="62.0" y="164.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">처음</text>
+<rect x="130.0" y="104.0" width="150.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="205.0" y="127.8" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">앞 토막</text>
+<line x1="280.0" y1="122.0" x2="620.0" y2="122.0" stroke="#8b98a5" stroke-width="7" stroke-linecap="round"/>
+<rect x="620.0" y="104.0" width="150.0" height="36.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="695.0" y="127.8" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">뒤 토막</text>
+<text x="296.0" y="108.0" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">GU</text>
+<text x="604.0" y="108.0" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">AG</text>
+<circle cx="520.0" cy="122.0" r="15" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="520.0" y="128.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<path d="M512 142 C470 184 340 184 292 140" fill="none" stroke="#d9731a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="298.0" y1="146.0" x2="295.0" y2="142.5" stroke="#d9731a" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="288.0,134.0 300.1,138.2 290.0,146.7" fill="#d9731a"/>
+<text x="330.0" y="196.0" font-size="16" fill="#d9731a" text-anchor="middle" font-weight="700">A가 머리를 문다</text>
+<circle cx="62.0" cy="250.0" r="17" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="62.0" y="256.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="62.0" y="292.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">첫 걸음</text>
+<rect x="130.0" y="232.0" width="150.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="205.0" y="255.8" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">앞 토막</text>
+<path d="M520 250 C520 186 400 186 400 250 C400 308 520 308 520 250" fill="none" stroke="#8b98a5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="520.0" y1="250.0" x2="620.0" y2="250.0" stroke="#8b98a5" stroke-width="7" stroke-linecap="round"/>
+<rect x="620.0" y="232.0" width="150.0" height="36.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="695.0" y="255.8" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">뒤 토막</text>
+<circle cx="520.0" cy="250.0" r="15" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="520.0" y="256.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<text x="460.0" y="256.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="700">올가미</text>
+<path d="M282 272 C330 336 560 336 612 276" fill="none" stroke="#2b6cb0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="606.0" y1="283.0" x2="608.6" y2="280.1" stroke="#2b6cb0" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="616.0,272.0 613.5,284.6 603.7,275.7" fill="#2b6cb0"/>
+<text x="690.0" y="316.0" font-size="16" fill="#2b6cb0" text-anchor="middle" font-weight="700">앞 토막의 끝이 친다</text>
+<circle cx="62.0" cy="376.0" r="17" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="62.0" y="382.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="62.0" y="418.0" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">둘째 걸음</text>
+<rect x="130.0" y="358.0" width="150.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="205.0" y="381.8" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">앞 토막</text>
+<rect x="280.0" y="358.0" width="150.0" height="36.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="355.0" y="381.8" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">뒤 토막</text>
+<text x="280.0" y="418.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">이어졌다</text>
+<path d="M640 376 C640 334 550 334 550 376 C550 414 640 414 640 376" fill="none" stroke="#8b98a5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="640.0" y1="376.0" x2="720.0" y2="376.0" stroke="#8b98a5" stroke-width="7" stroke-linecap="round"/>
+<circle cx="640.0" cy="376.0" r="11" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="738.0" y="382.0" font-size="16.5" fill="#51606e" text-anchor="start" font-weight="700">풀려 나간다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">끊는 힘을 그대로 잇는 데 쓴다. 중심에서 일하는 것은 RNA다</text>
+</svg>

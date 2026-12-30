@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">가운데가 사라진 메모</title><desc id="d">긴 RNA와 짧은 메모에 같은 모자와 꼬리가 있어 가운데를 잘라 이은 것이어야 한다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">가운데가 사라진 메모</text>
+<line x1="130.0" y1="120.0" x2="700.0" y2="120.0" stroke="#6b55b0" stroke-width="9" stroke-linecap="round"/>
+<circle cx="130.0" cy="120.0" r="12" fill="#fff6df" stroke="#22313f" stroke-width="3"/>
+<text x="712.0" y="126.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="725.0" y="126.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="738.0" y="126.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="751.0" y="126.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="764.0" y="126.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="777.0" y="126.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="130.0" y="94.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">모자</text>
+<text x="750.0" y="98.0" font-size="16.5" fill="#c0392b" text-anchor="middle" font-weight="700">꼬리</text>
+<text x="415.0" y="98.0" font-size="17" fill="#6b55b0" text-anchor="middle" font-weight="700">핵 안의 긴 RNA</text>
+<text x="60.0" y="212.0" font-size="17" fill="#51606e" text-anchor="start" font-weight="700">끝을 잘랐다면?</text>
+<line x1="270.0" y1="206.0" x2="390.0" y2="206.0" stroke="#6b55b0" stroke-width="9" stroke-linecap="round"/>
+<text x="440.0" y="212.0" font-size="16.5" fill="#22313f" text-anchor="start" font-weight="400">모자나 꼬리가 없어야 한다</text>
+<line x1="806.0" y1="196.0" x2="826.0" y2="216.0" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<line x1="826.0" y1="196.0" x2="806.0" y2="216.0" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<text x="60.0" y="292.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">실제 메모</text>
+<line x1="270.0" y1="286.0" x2="390.0" y2="286.0" stroke="#6b55b0" stroke-width="9" stroke-linecap="round"/>
+<circle cx="270.0" cy="286.0" r="12" fill="#fff6df" stroke="#22313f" stroke-width="3"/>
+<text x="402.0" y="292.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="415.0" y="292.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="428.0" y="292.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="441.0" y="292.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="454.0" y="292.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="467.0" y="292.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="510.0" y="292.0" font-size="16.5" fill="#22313f" text-anchor="start" font-weight="400">모자도 꼬리도 그대로 있다</text>
+<text x="60.0" y="390.0" font-size="17" fill="#2f8f83" text-anchor="start" font-weight="700">남은 답</text>
+<line x1="200.0" y1="384.0" x2="300.0" y2="384.0" stroke="#6b55b0" stroke-width="9" stroke-linecap="round"/>
+<circle cx="200.0" cy="384.0" r="12" fill="#fff6df" stroke="#22313f" stroke-width="3"/>
+<line x1="300.0" y1="384.0" x2="460.0" y2="384.0" stroke="#c9d1d9" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 16"/>
+<line x1="460.0" y1="384.0" x2="560.0" y2="384.0" stroke="#6b55b0" stroke-width="9" stroke-linecap="round"/>
+<text x="572.0" y="390.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="585.0" y="390.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="598.0" y="390.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="611.0" y="390.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="624.0" y="390.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="637.0" y="390.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<path d="M300 374 C330 336 430 336 460 374" fill="none" stroke="#2f8f83" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380.0" y="338.0" font-size="16.5" fill="#2f8f83" text-anchor="middle" font-weight="700">가운데를 들어내고 잇는다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">양 끝이 그대로인데 짧아졌다면 가운데가 빠진 것이다</text>
+</svg>

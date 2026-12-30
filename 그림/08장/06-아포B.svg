@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">마침표 하나</title><desc id="d">간의 메모는 CAA라 끝까지 읽고 창자의 메모는 UAA라 가운데서 멈춘다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">마침표 하나</text>
+<text x="450.0" y="86.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">DNA는 둘 다 같다</text>
+<rect x="50.0" y="104.0" width="800.0" height="126.0" rx="14" fill="#fafbfc" stroke="#2b6cb0" stroke-width="3"/>
+<text x="96.0" y="172.0" font-size="22" fill="#2b6cb0" text-anchor="middle" font-weight="700">간</text>
+<line x1="160.0" y1="152.0" x2="790.0" y2="152.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<rect x="410.0" y="133.0" width="74.0" height="38.0" rx="6" fill="#ffffff" stroke="#2b6cb0" stroke-width="3"/>
+<text x="447.0" y="159.0" font-size="20" fill="#2b6cb0" text-anchor="middle" font-weight="700">CAA</text>
+<text x="144.0" y="158.0" font-size="14" fill="#22313f" text-anchor="start" font-weight="400"></text>
+<text x="700.0" y="136.0" font-size="15" fill="#6b55b0" text-anchor="middle" font-weight="700">메모(RNA)</text>
+<rect x="160.0" y="184.0" width="630.0" height="18.0" rx="9" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="170.0" y="220.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">끝까지 만든다: 긴 단백질</text>
+<rect x="50.0" y="272.0" width="800.0" height="126.0" rx="14" fill="#fafbfc" stroke="#c0392b" stroke-width="3"/>
+<text x="96.0" y="340.0" font-size="22" fill="#c0392b" text-anchor="middle" font-weight="700">창자</text>
+<line x1="160.0" y1="320.0" x2="790.0" y2="320.0" stroke="#6b55b0" stroke-width="7" stroke-linecap="round"/>
+<rect x="410.0" y="301.0" width="74.0" height="38.0" rx="6" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<text x="447.0" y="327.0" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">UAA</text>
+<text x="144.0" y="326.0" font-size="14" fill="#22313f" text-anchor="start" font-weight="400"></text>
+<text x="700.0" y="304.0" font-size="15" fill="#6b55b0" text-anchor="middle" font-weight="700">메모(RNA)</text>
+<rect x="160.0" y="352.0" width="270.0" height="18.0" rx="9" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="170.0" y="388.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">가운데서 멈춘다: 앞쪽 절반</text>
+<text x="447.0" y="256.0" font-size="16.5" fill="#c0392b" text-anchor="middle" font-weight="700">창자에서만 C를 U로 고친다</text>
+<circle cx="447.0" cy="310.0" r="0" fill="#c0392b" stroke="none" stroke-width="2"/>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">UAA는 "여기서 끝"이라는 신호다. 글자 하나가 문장을 절반으로 끊는다</text>
+</svg>
