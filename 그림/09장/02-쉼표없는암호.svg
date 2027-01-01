@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">셈 두 번으로 스물</title><desc id="d">64에서 4를 빼고 3으로 나누면 20</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">셈 두 번으로 스물</text>
+<text x="60.0" y="100.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">1. 똑같은 글자 셋은 못 쓴다</text>
+<rect x="60.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="76.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="95.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="111.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="130.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="146.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<line x1="56.0" y1="160.0" x2="170.0" y2="114.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<rect x="192.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="208.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="227.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="243.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="262.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="278.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<line x1="188.0" y1="160.0" x2="302.0" y2="114.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<rect x="324.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="340.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="359.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="375.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="394.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="410.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<line x1="320.0" y1="160.0" x2="434.0" y2="114.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<rect x="456.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="472.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<rect x="491.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="507.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<rect x="526.0" y="118.0" width="32.0" height="36.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="542.0" y="143.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<line x1="452.0" y1="160.0" x2="566.0" y2="114.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<text x="840.0" y="142.0" font-size="23" fill="#2b6cb0" text-anchor="end" font-weight="700">64 - 4 = 60</text>
+<text x="60.0" y="212.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">2. 밀어 읽으면 서로 되는 셋 가운데 하나만 쓴다</text>
+<rect x="60.0" y="230.0" width="34.0" height="36.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="77.0" y="255.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="97.0" y="230.0" width="34.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="114.0" y="255.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="134.0" y="230.0" width="34.0" height="36.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="151.0" y="255.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="171.0" y="230.0" width="34.0" height="36.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="188.0" y="255.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="208.0" y="230.0" width="34.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="225.0" y="255.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="245.0" y="230.0" width="34.0" height="36.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="262.0" y="255.2" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<line x1="62.0" y1="284.0" x2="166.0" y2="284.0" stroke="#2f8f83" stroke-width="6" stroke-linecap="round"/>
+<text x="320.0" y="290.0" font-size="17" fill="#2f8f83" text-anchor="start" font-weight="700">ACG: 쓴다</text>
+<line x1="99.0" y1="314.0" x2="203.0" y2="314.0" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+<text x="320.0" y="320.0" font-size="17" fill="#c0392b" text-anchor="start" font-weight="700">CGA: 버린다</text>
+<line x1="136.0" y1="344.0" x2="240.0" y2="344.0" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+<text x="320.0" y="350.0" font-size="17" fill="#c0392b" text-anchor="start" font-weight="700">GAC: 버린다</text>
+<text x="840.0" y="300.0" font-size="23" fill="#2b6cb0" text-anchor="end" font-weight="700">60 ÷ 3 = 20</text>
+<text x="450.0" y="404.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">아미노산도 스무 가지. 딱 맞았다. 그런데 틀렸다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">처음 읽힌 낱말은 못 쓴다던 UUU였다</text>
+</svg>

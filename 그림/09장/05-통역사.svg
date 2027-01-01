@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">한 끝으로 읽고 한 끝으로 나른다</title><desc id="d">tRNA의 클로버 잎 모양. 아래 끝은 안티코돈 위 끝은 아미노산</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">한 끝으로 읽고 한 끝으로 나른다</text>
+<line x1="317.0" y1="123.9" x2="343.0" y2="123.9" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="135.6" x2="343.0" y2="135.6" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="147.3" x2="343.0" y2="147.3" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="159.0" x2="343.0" y2="159.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="170.7" x2="343.0" y2="170.7" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="182.4" x2="343.0" y2="182.4" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="194.1" x2="343.0" y2="194.1" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="256.2" x2="343.0" y2="256.2" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="268.6" x2="343.0" y2="268.6" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="281.0" x2="343.0" y2="281.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="293.4" x2="343.0" y2="293.4" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="317.0" y1="305.8" x2="343.0" y2="305.8" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="218.0" y1="212.0" x2="218.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="234.0" y1="212.0" x2="234.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="250.0" y1="212.0" x2="250.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="266.0" y1="212.0" x2="266.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="282.0" y1="212.0" x2="282.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="378.0" y1="212.0" x2="378.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="394.0" y1="212.0" x2="394.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="410.0" y1="212.0" x2="410.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="426.0" y1="212.0" x2="426.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<line x1="442.0" y1="212.0" x2="442.0" y2="238.0" stroke="#b9a9e0" stroke-width="3" stroke-linecap="round"/>
+<path d="M344 96 V205 Q344 211 352 211 H450 A30 30 0 1 1 450 239 H360 Q344 239 344 254 V312 A34 32 0 1 1 316 312 V254 Q316 239 300 239 H210 A30 30 0 1 1 210 211 H308 Q316 211 316 205 V116" fill="none" stroke="#6b55b0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="344.0" y1="98.0" x2="344.0" y2="84.0" stroke="#6b55b0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="344.0" cy="76.0" r="19" fill="#d9731a" stroke="#22313f" stroke-width="2.5"/>
+<text x="376.0" y="82.0" font-size="17" fill="#d9731a" text-anchor="start" font-weight="700">아미노산 (메티오닌)</text>
+<rect x="278.0" y="352.0" width="32.0" height="27.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="294.0" y="371.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<rect x="314.0" y="352.0" width="32.0" height="27.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="330.0" y="371.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="350.0" y="352.0" width="32.0" height="27.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="366.0" y="371.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="206.0" y="388.0" width="32.0" height="27.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="222.0" y="407.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="242.0" y="388.0" width="32.0" height="27.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="258.0" y="407.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="278.0" y="388.0" width="32.0" height="27.0" rx="6" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="294.0" y="407.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">A</text>
+<rect x="314.0" y="388.0" width="32.0" height="27.0" rx="6" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="330.0" y="407.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">U</text>
+<rect x="350.0" y="388.0" width="32.0" height="27.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="366.0" y="407.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="386.0" y="388.0" width="32.0" height="27.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="402.0" y="407.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">G</text>
+<rect x="422.0" y="388.0" width="32.0" height="27.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="438.0" y="407.6" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">C</text>
+<rect x="275.0" y="384.0" width="110.0" height="35.0" rx="6" fill="none" stroke="#22313f" stroke-width="3"/>
+<text x="190.0" y="408.0" font-size="17" fill="#51606e" text-anchor="end" font-weight="700">메모</text>
+<text x="402.0" y="372.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">안티코돈</text>
+<text x="472.0" y="408.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">코돈 AUG</text>
+<text x="600.0" y="150.0" font-size="18" fill="#d9731a" text-anchor="start" font-weight="700">위 끝: 재료를 든다</text>
+<text x="600.0" y="186.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">아래 끝: 글자를 읽는다</text>
+<text x="600.0" y="250.0" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">두 끝은 서로 멀다.</text>
+<text x="600.0" y="278.0" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">읽는 쪽은 무엇을 들었는지</text>
+<text x="600.0" y="306.0" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">모른다.</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">효모의 알라닌 통역사는 77글자였다. 이 그림은 생김새만 보인 개념도다</text>
+</svg>

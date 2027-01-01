@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">손에 든 채로 바꿔치기</title><desc id="d">시스테인 tRNA에 든 시스테인을 알라닌으로 바꾸었더니 시스테인 자리에 알라닌이 들어갔다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">손에 든 채로 바꿔치기</text>
+<text x="145.0" y="100.0" font-size="17.5" fill="#22313f" text-anchor="middle" font-weight="700">1. 제 재료를 들었다</text>
+<text x="445.0" y="100.0" font-size="17.5" fill="#22313f" text-anchor="middle" font-weight="700">2. 황을 떼어 바꾼다</text>
+<text x="750.0" y="100.0" font-size="17.5" fill="#22313f" text-anchor="middle" font-weight="700">3. 부엌에 보낸다</text>
+<rect x="64.0" y="190.0" width="92.0" height="92.0" rx="16" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<circle cx="110.0" cy="164.0" r="24" fill="#2b6cb0" stroke="none" stroke-width="2"/>
+<rect x="72.0" y="238.0" width="76.0" height="28.0" rx="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="110.0" y="258.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">시스테인</text>
+<line x1="156.0" y1="212.0" x2="184.0" y2="184.0" stroke="#2b6cb0" stroke-width="9" stroke-linecap="round"/>
+<circle cx="202.0" cy="166.0" r="29" fill="#2f8f83" stroke="#22313f" stroke-width="2.5"/>
+<text x="202.0" y="172.0" font-size="14.5" fill="#ffffff" text-anchor="middle" font-weight="700">시스</text>
+<rect x="364.0" y="190.0" width="92.0" height="92.0" rx="16" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<circle cx="410.0" cy="164.0" r="24" fill="#2b6cb0" stroke="none" stroke-width="2"/>
+<rect x="372.0" y="238.0" width="76.0" height="28.0" rx="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="410.0" y="258.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">시스테인</text>
+<line x1="456.0" y1="212.0" x2="484.0" y2="184.0" stroke="#2b6cb0" stroke-width="9" stroke-linecap="round"/>
+<circle cx="502.0" cy="166.0" r="29" fill="#c0392b" stroke="#22313f" stroke-width="2.5"/>
+<text x="502.0" y="172.0" font-size="14.5" fill="#ffffff" text-anchor="middle" font-weight="700">알라</text>
+<line x1="255.0" y1="214.0" x2="327.0" y2="214.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="340.0,214.0 327.0,221.8 327.0,206.2" fill="#22313f"/>
+<line x1="555.0" y1="214.0" x2="607.0" y2="214.0" stroke="#22313f" stroke-width="4" stroke-linecap="round"/>
+<polygon points="620.0,214.0 607.0,221.8 607.0,206.2" fill="#22313f"/>
+<circle cx="675.0" cy="180.0" r="30" fill="#8b98a5" stroke="#22313f" stroke-width="2.5"/>
+<text x="675.0" y="186.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">류신</text>
+<line x1="705.0" y1="180.0" x2="713.0" y2="180.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<circle cx="743.0" cy="180.0" r="30" fill="#c0392b" stroke="#22313f" stroke-width="2.5"/>
+<text x="743.0" y="186.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">알라</text>
+<line x1="773.0" y1="180.0" x2="781.0" y2="180.0" stroke="#22313f" stroke-width="5" stroke-linecap="round"/>
+<circle cx="811.0" cy="180.0" r="30" fill="#8b98a5" stroke="#22313f" stroke-width="2.5"/>
+<text x="811.0" y="186.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">발린</text>
+<line x1="743.0" y1="262.0" x2="743.0" y2="228.0" stroke="#c0392b" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="743.0,216.0 750.2,228.0 735.8,228.0" fill="#c0392b"/>
+<text x="743.0" y="286.0" font-size="16.5" fill="#c0392b" text-anchor="middle" font-weight="700">시스테인이 앉을 자리</text>
+<text x="450.0" y="346.0" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">명찰은 시스테인, 손에 든 것은 알라닌.</text>
+<text x="450.0" y="380.0" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">부엌은 명찰만 보고 통과시켰다.</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">암호를 진짜로 아는 것은 처음에 재료를 들려 주는 효소다</text>
+</svg>

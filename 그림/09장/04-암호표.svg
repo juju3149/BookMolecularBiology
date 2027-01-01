@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">예순네 칸이 다 찬 표</title><desc id="d">표준 유전암호표. 61칸은 아미노산 3칸은 끝</desc>
+<rect width="900" height="620" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">예순네 칸이 다 찬 표</text>
+<text x="160.0" y="80.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="700">둘째 글자 U</text>
+<text x="362.0" y="80.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="700">둘째 글자 C</text>
+<text x="564.0" y="80.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="700">둘째 글자 A</text>
+<text x="766.0" y="80.0" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="700">둘째 글자 G</text>
+<text x="40.0" y="152.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">U</text>
+<rect x="62.0" y="92.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="110.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UUU</text>
+<text x="124.0" y="110.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">페닐알라닌</text>
+<rect x="62.0" y="118.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="136.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UUC</text>
+<text x="124.0" y="136.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">페닐알라닌</text>
+<rect x="62.0" y="144.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="74.0" y="162.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UUA</text>
+<text x="124.0" y="162.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">류신</text>
+<rect x="62.0" y="170.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="74.0" y="188.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UUG</text>
+<text x="124.0" y="188.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">류신</text>
+<rect x="264.0" y="92.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="110.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UCU</text>
+<text x="326.0" y="110.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">세린</text>
+<rect x="264.0" y="118.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="136.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UCC</text>
+<text x="326.0" y="136.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">세린</text>
+<rect x="264.0" y="144.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="162.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UCA</text>
+<text x="326.0" y="162.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">세린</text>
+<rect x="264.0" y="170.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="188.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UCG</text>
+<text x="326.0" y="188.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">세린</text>
+<rect x="466.0" y="92.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="110.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UAU</text>
+<text x="528.0" y="110.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">티로신</text>
+<rect x="466.0" y="118.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="136.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UAC</text>
+<text x="528.0" y="136.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">티로신</text>
+<rect x="466.0" y="144.0" width="196.0" height="25.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<text x="478.0" y="162.0" font-size="15.5" fill="#ffffff" text-anchor="start" font-weight="700">UAA</text>
+<text x="528.0" y="162.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="400">끝</text>
+<rect x="466.0" y="170.0" width="196.0" height="25.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<text x="478.0" y="188.0" font-size="15.5" fill="#ffffff" text-anchor="start" font-weight="700">UAG</text>
+<text x="528.0" y="188.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="400">끝</text>
+<rect x="668.0" y="92.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="110.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UGU</text>
+<text x="730.0" y="110.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">시스테인</text>
+<rect x="668.0" y="118.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="136.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UGC</text>
+<text x="730.0" y="136.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">시스테인</text>
+<rect x="668.0" y="144.0" width="196.0" height="25.0" rx="3" fill="#22313f" stroke="none" stroke-width="0"/>
+<text x="680.0" y="162.0" font-size="15.5" fill="#ffffff" text-anchor="start" font-weight="700">UGA</text>
+<text x="730.0" y="162.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="400">끝</text>
+<rect x="668.0" y="170.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="188.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">UGG</text>
+<text x="730.0" y="188.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">트립토판</text>
+<text x="40.0" y="264.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">C</text>
+<rect x="62.0" y="204.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="222.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CUU</text>
+<text x="124.0" y="222.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">류신</text>
+<rect x="62.0" y="230.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="248.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CUC</text>
+<text x="124.0" y="248.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">류신</text>
+<rect x="62.0" y="256.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="274.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CUA</text>
+<text x="124.0" y="274.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">류신</text>
+<rect x="62.0" y="282.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="300.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CUG</text>
+<text x="124.0" y="300.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">류신</text>
+<rect x="264.0" y="204.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="222.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CCU</text>
+<text x="326.0" y="222.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">프롤린</text>
+<rect x="264.0" y="230.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="248.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CCC</text>
+<text x="326.0" y="248.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">프롤린</text>
+<rect x="264.0" y="256.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="274.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CCA</text>
+<text x="326.0" y="274.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">프롤린</text>
+<rect x="264.0" y="282.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="300.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CCG</text>
+<text x="326.0" y="300.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">프롤린</text>
+<rect x="466.0" y="204.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="222.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CAU</text>
+<text x="528.0" y="222.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">히스티딘</text>
+<rect x="466.0" y="230.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="248.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CAC</text>
+<text x="528.0" y="248.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">히스티딘</text>
+<rect x="466.0" y="256.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="478.0" y="274.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CAA</text>
+<text x="528.0" y="274.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글루타민</text>
+<rect x="466.0" y="282.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="478.0" y="300.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CAG</text>
+<text x="528.0" y="300.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글루타민</text>
+<rect x="668.0" y="204.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="222.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CGU</text>
+<text x="730.0" y="222.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아르기닌</text>
+<rect x="668.0" y="230.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="248.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CGC</text>
+<text x="730.0" y="248.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아르기닌</text>
+<rect x="668.0" y="256.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="274.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CGA</text>
+<text x="730.0" y="274.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아르기닌</text>
+<rect x="668.0" y="282.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="300.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">CGG</text>
+<text x="730.0" y="300.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아르기닌</text>
+<text x="40.0" y="376.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">A</text>
+<rect x="62.0" y="316.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="334.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AUU</text>
+<text x="124.0" y="334.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">이소류신</text>
+<rect x="62.0" y="342.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="360.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AUC</text>
+<text x="124.0" y="360.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">이소류신</text>
+<rect x="62.0" y="368.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="386.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AUA</text>
+<text x="124.0" y="386.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">이소류신</text>
+<rect x="62.0" y="394.0" width="196.0" height="25.0" rx="3" fill="#dcefe9" stroke="none" stroke-width="0"/>
+<text x="74.0" y="412.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AUG</text>
+<text x="124.0" y="412.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">메티오닌(시작)</text>
+<rect x="264.0" y="316.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="334.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">ACU</text>
+<text x="326.0" y="334.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">트레오닌</text>
+<rect x="264.0" y="342.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="360.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">ACC</text>
+<text x="326.0" y="360.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">트레오닌</text>
+<rect x="264.0" y="368.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="386.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">ACA</text>
+<text x="326.0" y="386.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">트레오닌</text>
+<rect x="264.0" y="394.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="412.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">ACG</text>
+<text x="326.0" y="412.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">트레오닌</text>
+<rect x="466.0" y="316.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="334.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AAU</text>
+<text x="528.0" y="334.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아스파라긴</text>
+<rect x="466.0" y="342.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="360.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AAC</text>
+<text x="528.0" y="360.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아스파라긴</text>
+<rect x="466.0" y="368.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="478.0" y="386.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AAA</text>
+<text x="528.0" y="386.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">라이신</text>
+<rect x="466.0" y="394.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="478.0" y="412.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AAG</text>
+<text x="528.0" y="412.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">라이신</text>
+<rect x="668.0" y="316.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="334.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AGU</text>
+<text x="730.0" y="334.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">세린</text>
+<rect x="668.0" y="342.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="360.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AGC</text>
+<text x="730.0" y="360.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">세린</text>
+<rect x="668.0" y="368.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="680.0" y="386.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AGA</text>
+<text x="730.0" y="386.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아르기닌</text>
+<rect x="668.0" y="394.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="680.0" y="412.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">AGG</text>
+<text x="730.0" y="412.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아르기닌</text>
+<text x="40.0" y="488.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">G</text>
+<rect x="62.0" y="428.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="446.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GUU</text>
+<text x="124.0" y="446.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">발린</text>
+<rect x="62.0" y="454.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="472.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GUC</text>
+<text x="124.0" y="472.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">발린</text>
+<rect x="62.0" y="480.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="498.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GUA</text>
+<text x="124.0" y="498.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">발린</text>
+<rect x="62.0" y="506.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="74.0" y="524.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GUG</text>
+<text x="124.0" y="524.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">발린</text>
+<rect x="264.0" y="428.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="446.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GCU</text>
+<text x="326.0" y="446.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">알라닌</text>
+<rect x="264.0" y="454.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="472.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GCC</text>
+<text x="326.0" y="472.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">알라닌</text>
+<rect x="264.0" y="480.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="498.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GCA</text>
+<text x="326.0" y="498.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">알라닌</text>
+<rect x="264.0" y="506.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="276.0" y="524.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GCG</text>
+<text x="326.0" y="524.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">알라닌</text>
+<rect x="466.0" y="428.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="446.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GAU</text>
+<text x="528.0" y="446.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아스파르트산</text>
+<rect x="466.0" y="454.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="478.0" y="472.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GAC</text>
+<text x="528.0" y="472.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아스파르트산</text>
+<rect x="466.0" y="480.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="478.0" y="498.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GAA</text>
+<text x="528.0" y="498.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글루탐산</text>
+<rect x="466.0" y="506.0" width="196.0" height="25.0" rx="3" fill="#fdeedd" stroke="none" stroke-width="0"/>
+<text x="478.0" y="524.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GAG</text>
+<text x="528.0" y="524.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글루탐산</text>
+<rect x="668.0" y="428.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="446.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GGU</text>
+<text x="730.0" y="446.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글리신</text>
+<rect x="668.0" y="454.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="472.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GGC</text>
+<text x="730.0" y="472.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글리신</text>
+<rect x="668.0" y="480.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="498.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GGA</text>
+<text x="730.0" y="498.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글리신</text>
+<rect x="668.0" y="506.0" width="196.0" height="25.0" rx="3" fill="#e4eefb" stroke="none" stroke-width="0"/>
+<text x="680.0" y="524.0" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="700">GGG</text>
+<text x="730.0" y="524.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">글리신</text>
+<text x="40.0" y="76.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="700">첫째</text>
+<rect x="50.0" y="558.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="588.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">세로로 같은 뜻이 이어진다. 셋째 글자는 바뀌어도 뜻이 그대로일 때가 많다</text>
+</svg>
