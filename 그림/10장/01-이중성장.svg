@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">두 번 자라는 대장균</title><desc id="d">포도당을 먹고 자라다 멈추고 젖당용 효소를 만든 뒤 다시 자란다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">두 번 자라는 대장균</text>
+<rect x="100.0" y="90.0" width="250.0" height="284.0" rx="0" fill="#e9f1fb" stroke="none" stroke-width="2"/>
+<rect x="350.0" y="90.0" width="150.0" height="284.0" rx="0" fill="#f1f3f5" stroke="none" stroke-width="2"/>
+<rect x="500.0" y="90.0" width="330.0" height="284.0" rx="0" fill="#fdeedd" stroke="none" stroke-width="2"/>
+<line x1="100.0" y1="374.0" x2="839.0" y2="374.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="850.0,374.0 839.0,380.6 839.0,367.4" fill="#22313f"/>
+<line x1="100.0" y1="374.0" x2="100.0" y2="85.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="100.0,74.0 106.6,85.0 93.4,85.0" fill="#22313f"/>
+<text x="475.0" y="402.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="700">시간</text>
+<text x="112.0" y="82.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="700">균의 수</text>
+<path d="M104 358 C200 350 270 290 330 228 C342 216 350 212 362 211 L488 209 C520 207 600 130 700 112 C750 104 790 103 820 103" fill="none" stroke="#2f8f83" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225.0" y="130.0" font-size="17.5" fill="#2b6cb0" text-anchor="middle" font-weight="700">포도당을 먹는다</text>
+<text x="425.0" y="130.0" font-size="17.5" fill="#22313f" text-anchor="middle" font-weight="700">멈춘다</text>
+<text x="640.0" y="330.0" font-size="17.5" fill="#d9731a" text-anchor="middle" font-weight="700">젖당을 먹는다</text>
+<text x="425.0" y="262.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">젖당 효소를</text>
+<text x="425.0" y="286.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">만드는 중</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">세균은 지금 필요한 효소를 어떻게 알고 만들까? (개념도)</text>
+</svg>

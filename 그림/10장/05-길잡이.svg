@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">일곱 길잡이</title><desc id="d">대장균의 일곱 시그마 인자와 맡은 일</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">일곱 길잡이</text>
+<circle cx="150.0" cy="240.0" r="66" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="150.0" y="232.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">적는 효소</text>
+<text x="150.0" y="258.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="400">(하나)</text>
+<path d="M218 240 C270 240 280 104 330 104" fill="none" stroke="#c3ccd4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330.0" y="86.0" width="110.0" height="37.0" rx="18" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="385.0" y="111.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">σ70</text>
+<line x1="448.0" y1="104.0" x2="485.0" y2="104.0" stroke="#2b6cb0" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="496.0,104.0 485.0,110.6 485.0,97.4" fill="#2b6cb0"/>
+<text x="510.0" y="111.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">평소 살림</text>
+<path d="M218 240 C270 240 280 154 330 154" fill="none" stroke="#c3ccd4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330.0" y="136.0" width="110.0" height="37.0" rx="18" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="385.0" y="161.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">σ38</text>
+<line x1="448.0" y1="154.0" x2="485.0" y2="154.0" stroke="#d9731a" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="496.0,154.0 485.0,160.6 485.0,147.4" fill="#d9731a"/>
+<text x="510.0" y="161.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="400">굶주림, 쉬는 때</text>
+<path d="M218 240 C270 240 280 204 330 204" fill="none" stroke="#c3ccd4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330.0" y="186.0" width="110.0" height="37.0" rx="18" fill="#c0392b" stroke="none" stroke-width="0"/>
+<text x="385.0" y="211.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">σ32</text>
+<line x1="448.0" y1="204.0" x2="485.0" y2="204.0" stroke="#c0392b" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="496.0,204.0 485.0,210.6 485.0,197.4" fill="#c0392b"/>
+<text x="510.0" y="211.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="400">더위</text>
+<path d="M218 240 C270 240 280 254 330 254" fill="none" stroke="#c3ccd4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330.0" y="236.0" width="110.0" height="37.0" rx="18" fill="#a33a5b" stroke="none" stroke-width="0"/>
+<text x="385.0" y="261.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">σ24</text>
+<line x1="448.0" y1="254.0" x2="485.0" y2="254.0" stroke="#a33a5b" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="496.0,254.0 485.0,260.6 485.0,247.4" fill="#a33a5b"/>
+<text x="510.0" y="261.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="400">심한 더위, 껍질의 이상</text>
+<path d="M218 240 C270 240 280 304 330 304" fill="none" stroke="#c3ccd4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330.0" y="286.0" width="110.0" height="37.0" rx="18" fill="#2f8f83" stroke="none" stroke-width="0"/>
+<text x="385.0" y="311.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">σ54</text>
+<line x1="448.0" y1="304.0" x2="485.0" y2="304.0" stroke="#2f8f83" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="496.0,304.0 485.0,310.6 485.0,297.4" fill="#2f8f83"/>
+<text x="510.0" y="311.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="400">질소가 모자랄 때</text>
+<path d="M218 240 C270 240 280 354 330 354" fill="none" stroke="#c3ccd4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330.0" y="336.0" width="110.0" height="37.0" rx="18" fill="#6b55b0" stroke="none" stroke-width="0"/>
+<text x="385.0" y="361.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">σ28</text>
+<line x1="448.0" y1="354.0" x2="485.0" y2="354.0" stroke="#6b55b0" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="496.0,354.0 485.0,360.6 485.0,347.4" fill="#6b55b0"/>
+<text x="510.0" y="361.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="400">헤엄치는 꼬리</text>
+<path d="M218 240 C270 240 280 404 330 404" fill="none" stroke="#c3ccd4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330.0" y="386.0" width="110.0" height="37.0" rx="18" fill="#7a6a3a" stroke="none" stroke-width="0"/>
+<text x="385.0" y="411.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">σ19</text>
+<line x1="448.0" y1="404.0" x2="485.0" y2="404.0" stroke="#7a6a3a" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="496.0,404.0 485.0,410.6 485.0,397.4" fill="#7a6a3a"/>
+<text x="510.0" y="411.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="400">철을 들여오기</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">효소는 그대로 두고 길잡이만 바꾸면 수십 곳이 한꺼번에 켜진다</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">켜는 물건인가, 누르는 물건인가</title><desc id="d">효소가 곧장 만들어지다가 천천히 멎었으므로 억제 단백질이 쌓인 것이다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">켜는 물건인가, 누르는 물건인가</text>
+<text x="60.0" y="92.0" font-size="17.5" fill="#22313f" text-anchor="start" font-weight="700">늘 켜진 고장 난 균에 멀쩡한 유전자를 넣으면</text>
+<rect x="60.0" y="112.0" width="370.0" height="304.0" rx="14" fill="#fafbfc" stroke="#51606e" stroke-width="2.5"/>
+<text x="245.0" y="142.0" font-size="17.5" fill="#51606e" text-anchor="middle" font-weight="700">켜는 물건을 만드는 유전자라면</text>
+<line x1="100.0" y1="372.0" x2="389.0" y2="372.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="400.0,372.0 389.0,378.6 389.0,365.4" fill="#22313f"/>
+<line x1="100.0" y1="372.0" x2="100.0" y2="181.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="100.0,170.0 106.6,181.0 93.4,181.0" fill="#22313f"/>
+<text x="250.0" y="400.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="700">유전자가 들어간 뒤의 시간</text>
+<text x="112.0" y="178.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="700">효소</text>
+<path d="M104 370 L200 366 C260 360 320 270 378 206" fill="none" stroke="#9aa6b1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130.0" y="300.0" font-size="15.5" fill="#51606e" text-anchor="start" font-weight="400">물건이 쌓일 때까지</text>
+<text x="130.0" y="322.0" font-size="15.5" fill="#51606e" text-anchor="start" font-weight="400">기다린다</text>
+<rect x="480.0" y="112.0" width="370.0" height="304.0" rx="14" fill="#fafbfc" stroke="#c0392b" stroke-width="2.5"/>
+<text x="665.0" y="142.0" font-size="17.5" fill="#c0392b" text-anchor="middle" font-weight="700">실제로 본 것</text>
+<line x1="520.0" y1="372.0" x2="809.0" y2="372.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="820.0,372.0 809.0,378.6 809.0,365.4" fill="#22313f"/>
+<line x1="520.0" y1="372.0" x2="520.0" y2="181.0" stroke="#22313f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="520.0,170.0 526.6,181.0 513.4,181.0" fill="#22313f"/>
+<text x="670.0" y="400.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="700">유전자가 들어간 뒤의 시간</text>
+<text x="532.0" y="178.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="700">효소</text>
+<path d="M524 370 L630 250 C670 208 710 204 798 202" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="608.0" y="318.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">곧장 만들다가</text>
+<text x="608.0" y="342.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">천천히 멎는다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">멎는 데 시간이 걸렸다: 누르는 물건이 쌓인 것이다 (개념도)</text>
+</svg>

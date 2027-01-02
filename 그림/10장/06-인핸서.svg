@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">휘어 와서 켠다</title><desc id="d">인핸서가 멀리 떨어져 있어도 DNA가 고리처럼 휘어 유전자를 켠다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">휘어 와서 켠다</text>
+<text x="60.0" y="92.0" font-size="17" fill="#51606e" text-anchor="start" font-weight="700">펴 놓으면</text>
+<line x1="170.0" y1="86.0" x2="840.0" y2="86.0" stroke="#8b98a5" stroke-width="7" stroke-linecap="round"/>
+<rect x="190.0" y="72.0" width="70.0" height="28.0" rx="5" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="225.0" y="92.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">스위치</text>
+<rect x="720.0" y="72.0" width="100.0" height="28.0" rx="5" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="770.0" y="92.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">유전자</text>
+<text x="490.0" y="118.0" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">거의 백만 글자</text>
+<text x="60.0" y="166.0" font-size="17" fill="#51606e" text-anchor="start" font-weight="700">세포 속에서</text>
+<path d="M180 350 H292 M428 350 H700" fill="none" stroke="#8b98a5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392 302 C520 250 560 150 400 146 C240 142 190 250 292 350" fill="none" stroke="#8b98a5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="312.0" y="284.0" width="92.0" height="36.0" rx="6" fill="#d9731a" stroke="none" stroke-width="0"/>
+<text x="358.0" y="308.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">스위치</text>
+<rect x="292.0" y="332.0" width="136.0" height="36.0" rx="6" fill="#2b6cb0" stroke="none" stroke-width="0"/>
+<text x="360.0" y="356.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">유전자</text>
+<line x1="440.0" y1="334.0" x2="487.5" y2="319.7" stroke="#2f8f83" stroke-width="4" stroke-linecap="round"/>
+<polygon points="500.0,316.0 489.8,327.2 485.3,312.3" fill="#2f8f83"/>
+<text x="508.0" y="318.0" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">켜진다</text>
+<text x="360.0" y="212.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="700">사이의 DNA가 고리가 된다</text>
+<rect x="610.0" y="160.0" width="250.0" height="166.0" rx="12" fill="#fafbfc" stroke="#c3ccd4" stroke-width="2"/>
+<text x="630.0" y="192.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">글자가 조금 바뀌면</text>
+<text x="630.0" y="216.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="400">발가락 여섯인 고양이</text>
+<text x="630.0" y="258.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">17글자가 빠진 뱀의 것</text>
+<text x="630.0" y="282.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="400">생쥐에 넣으면 다리가</text>
+<text x="630.0" y="306.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="400">짤막해진다</text>
+<text x="450.0" y="408.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">두 경우 모두 유전자는 멀쩡하다</text>
+<rect x="50.0" y="438.0" width="800.0" height="46.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">고리가 되어 만난다는 것은 유력한 설명이다 (개념도)</text>
+</svg>
